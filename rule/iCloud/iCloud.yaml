@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-11-27 20:45:46
-# 条数：blackmatrix7 61 条 + MetaCubeX 52 条 (geosite 52 / geoip 0) → 去重合并 62 条，去冗 1 条，实存 61 条
-# Hash：2efdd765f4ad570536f2746379222630bd18cf634b5305eb8c66e7114f31d353
+# 上次更新时间：2026-12-02 16:39:50
+# 条数：blackmatrix7 61 条 + MetaCubeX 53 条 (geosite 53 / geoip 0) → 去重合并 63 条，去冗 1 条，实存 62 条
+# Hash：c75aa43767ca84817b91213a3807fbe2b0d0bf974ef5076aacf6117e4fda2373
 payload:
   - DOMAIN-KEYWORD,icloud.com.akadns.net
   - DOMAIN-SUFFIX,apple-cloudkit.com
@@ -21,7 +21,9 @@ payload:
   - DOMAIN-SUFFIX,icloud.ch
   - DOMAIN-SUFFIX,icloud.cn
   - DOMAIN-SUFFIX,icloud.com
+  - DOMAIN-SUFFIX,icloud.com.akadns.net
   - DOMAIN-SUFFIX,icloud.com.cn
+  - DOMAIN-SUFFIX,icloud.com.edgekey.net
   - DOMAIN-SUFFIX,icloud.de
   - DOMAIN-SUFFIX,icloud.ee
   - DOMAIN-SUFFIX,icloud.fi
@@ -62,5 +64,4 @@ payload:
   - DOMAIN-SUFFIX,me.com
   - DOMAIN-SUFFIX,myicloud.net
   - DOMAIN-SUFFIX,mylcloud.net
-  - DOMAIN-SUFFIX,www-cdn.icloud.com.akadns.net
   - DOMAIN-SUFFIX,wwwicloud.com

@@ -1,14 +1,13 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-11-30 15:28:29
-# 条数：blackmatrix7 1592 条 + MetaCubeX 1668 条 (geosite 1668 / geoip 0) → 去重合并 1853 条，去冗 260 条，实存 1593 条
-# Hash：975d8a59ba1def78c39381b0f7e23a02a4d83568c25c5c62d263fe9e388c467a
+# 上次更新时间：2026-12-02 16:39:12
+# 条数：blackmatrix7 1592 条 + MetaCubeX 1673 条 (geosite 1673 / geoip 0) → 去重合并 1858 条，去冗 267 条，实存 1591 条
+# Hash：43746e1cbb8c6bc5ce222935160f892a6a6fdc9b49d3881990db9c81004fae1e
 payload:
   - DOMAIN,apple-events.akamaized.net
   - DOMAIN,appleworldwidedeveloper.hb-api.omtrdc.net
   - DOMAIN,appleworldwidedeveloper.sc.omtrdc.net
   - DOMAIN,beatselectronicsllc.tt.omtrdc.net
   - DOMAIN,e16991.b.akamaiedge.net
-  - DOMAIN,lookup-api.apple.com.edgekey.net
   - DOMAIN,notary-submissions-prod.s3-accelerate.amazonaws.com
   - DOMAIN,notary-submissions-prod.s3.us-west-2.amazonaws.com
   - DOMAIN,p-events-delivery.akamaized.net
@@ -150,6 +149,7 @@ payload:
   - DOMAIN-SUFFIX,apple.com.co
   - DOMAIN-SUFFIX,apple.com.de
   - DOMAIN-SUFFIX,apple.com.do
+  - DOMAIN-SUFFIX,apple.com.edgekey.net
   - DOMAIN-SUFFIX,apple.com.gr
   - DOMAIN-SUFFIX,apple.com.gy
   - DOMAIN-SUFFIX,apple.com.jm
@@ -976,7 +976,6 @@ payload:
   - DOMAIN-SUFFIX,gobeatsye.com
   - DOMAIN-SUFFIX,gobuyonlinestore.net
   - DOMAIN-SUFFIX,goodsdunk.net
-  - DOMAIN-SUFFIX,gsp4-cn.ls.apple.com.edgekey.net
   - DOMAIN-SUFFIX,headphonepubs.com
   - DOMAIN-SUFFIX,headphones-cool.com
   - DOMAIN-SUFFIX,headphones-dre.com
@@ -1025,6 +1024,7 @@ payload:
   - DOMAIN-SUFFIX,icloud.ch
   - DOMAIN-SUFFIX,icloud.com
   - DOMAIN-SUFFIX,icloud.com.cn
+  - DOMAIN-SUFFIX,icloud.com.edgekey.net
   - DOMAIN-SUFFIX,icloud.de
   - DOMAIN-SUFFIX,icloud.ee
   - DOMAIN-SUFFIX,icloud.fi
@@ -1490,7 +1490,6 @@ payload:
   - DOMAIN-SUFFIX,specialtyheadphones.com
   - DOMAIN-SUFFIX,spektral.cc
   - DOMAIN-SUFFIX,spiritclubs.com
-  - DOMAIN-SUFFIX,store.apple.com.edgekey.net
   - DOMAIN-SUFFIX,straightouttasomewhere.com
   - DOMAIN-SUFFIX,studiobeatsbydrdre.com
   - DOMAIN-SUFFIX,sulwerphoto.com
@@ -1550,7 +1549,6 @@ payload:
   - DOMAIN-SUFFIX,wuxiapple.com
   - DOMAIN-SUFFIX,wwapple.net
   - DOMAIN-SUFFIX,www-sms-apple.com
-  - DOMAIN-SUFFIX,www.apple.com.edgekey.net
   - DOMAIN-SUFFIX,wwwapple.com
   - DOMAIN-SUFFIX,wwwapple.net
   - DOMAIN-SUFFIX,wwwapplemusic.com
