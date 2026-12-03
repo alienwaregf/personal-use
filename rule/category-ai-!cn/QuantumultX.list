@@ -36,9 +36,11 @@ HOST,production-openaicom-storage.azureedge.net,category-ai-!cn
 HOST,servd-anthropic-website.b-cdn.net,category-ai-!cn
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,category-ai-!cn
 HOST-SUFFIX,agentclientprotocol.com,category-ai-!cn
+HOST-SUFFIX,ai.meta.com,category-ai-!cn
 HOST-SUFFIX,ai.studio,category-ai-!cn
 HOST-SUFFIX,aicode.googleapis.com,category-ai-!cn
 HOST-SUFFIX,aida.googleapis.com,category-ai-!cn
+HOST-SUFFIX,aidemos.meta.com,category-ai-!cn
 HOST-SUFFIX,aisandbox-pa.googleapis.com,category-ai-!cn
 HOST-SUFFIX,aistudio.google.com,category-ai-!cn
 HOST-SUFFIX,ant.dev,category-ai-!cn
@@ -151,6 +153,7 @@ HOST-SUFFIX,labs.google.com,category-ai-!cn
 HOST-SUFFIX,labstailwind.pa.googleapis.com,category-ai-!cn
 HOST-SUFFIX,langchain.com,category-ai-!cn
 HOST-SUFFIX,liveperson.net,category-ai-!cn
+HOST-SUFFIX,llama.com,category-ai-!cn
 HOST-SUFFIX,lmstudio.ai,category-ai-!cn
 HOST-SUFFIX,lovart.ai,category-ai-!cn
 HOST-SUFFIX,lpsnmedia.net,category-ai-!cn
@@ -211,6 +214,7 @@ HOST-SUFFIX,trae.ai,category-ai-!cn
 HOST-SUFFIX,tripo3d.ai,category-ai-!cn
 HOST-SUFFIX,turn.livekit.cloud,category-ai-!cn
 HOST-SUFFIX,typesafe.ai,category-ai-!cn
+HOST-SUFFIX,vibes.ai,category-ai-!cn
 HOST-SUFFIX,windsurf.build,category-ai-!cn
 HOST-SUFFIX,windsurf.com,category-ai-!cn
 HOST-SUFFIX,x.ai,category-ai-!cn

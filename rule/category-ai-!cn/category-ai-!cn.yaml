@@ -1,7 +1,7 @@
 # 数据来源：MetaCubeX
-# 上次更新时间：2026-12-02 16:39:50
-# 条数：blackmatrix7 0 条 + MetaCubeX 219 条 (geosite 219 / geoip 0) → 去重合并 219 条
-# Hash：fd1d04e18cbef95d8caa81feda16a60bd1e482b27851abccb049e01ba395b7c0
+# 上次更新时间：2026-12-03 19:11:07
+# 条数：blackmatrix7 0 条 + MetaCubeX 223 条 (geosite 223 / geoip 0) → 去重合并 223 条
+# Hash：262c3f1301516a13b6c7b44cac02f754d81308a25552a30fde4993534a405958
 payload:
   - DOMAIN,ai.google.dev
   - DOMAIN,alkalicore-pa.clients6.google.com
@@ -41,9 +41,11 @@ payload:
   - DOMAIN,servd-anthropic-website.b-cdn.net
   - DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
   - DOMAIN-SUFFIX,agentclientprotocol.com
+  - DOMAIN-SUFFIX,ai.meta.com
   - DOMAIN-SUFFIX,ai.studio
   - DOMAIN-SUFFIX,aicode.googleapis.com
   - DOMAIN-SUFFIX,aida.googleapis.com
+  - DOMAIN-SUFFIX,aidemos.meta.com
   - DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
   - DOMAIN-SUFFIX,aistudio.google.com
   - DOMAIN-SUFFIX,ant.dev
@@ -156,6 +158,7 @@ payload:
   - DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
   - DOMAIN-SUFFIX,langchain.com
   - DOMAIN-SUFFIX,liveperson.net
+  - DOMAIN-SUFFIX,llama.com
   - DOMAIN-SUFFIX,lmstudio.ai
   - DOMAIN-SUFFIX,lovart.ai
   - DOMAIN-SUFFIX,lpsnmedia.net
@@ -216,6 +219,7 @@ payload:
   - DOMAIN-SUFFIX,tripo3d.ai
   - DOMAIN-SUFFIX,turn.livekit.cloud
   - DOMAIN-SUFFIX,typesafe.ai
+  - DOMAIN-SUFFIX,vibes.ai
   - DOMAIN-SUFFIX,windsurf.build
   - DOMAIN-SUFFIX,windsurf.com
   - DOMAIN-SUFFIX,x.ai
