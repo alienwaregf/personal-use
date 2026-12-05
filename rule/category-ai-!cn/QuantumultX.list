@@ -21,6 +21,8 @@ HOST,http-intake.logs.us5.datadoghq.com,category-ai-!cn
 HOST,notebooklm-pa.googleapis.com,category-ai-!cn
 HOST,notebooklm.googleapis.com,category-ai-!cn
 HOST,o1158394.ingest.us.sentry.io,category-ai-!cn
+HOST,o207216.ingest.sentry.io,category-ai-!cn
+HOST,o207216.ingest.us.sentry.io,category-ai-!cn
 HOST,o33249.ingest.sentry.io,category-ai-!cn
 HOST,o33249.ingest.us.sentry.io,category-ai-!cn
 HOST,openai.qualtrics.com,category-ai-!cn
@@ -187,6 +189,7 @@ HOST-SUFFIX,opal.google.com,category-ai-!cn
 HOST-SUFFIX,openai.com,category-ai-!cn
 HOST-SUFFIX,openai.com.cdn.cloudflare.net,category-ai-!cn
 HOST-SUFFIX,openai.org,category-ai-!cn
+HOST-SUFFIX,openaimerge.com,category-ai-!cn
 HOST-SUFFIX,openart.ai,category-ai-!cn
 HOST-SUFFIX,openclaw.ai,category-ai-!cn
 HOST-SUFFIX,opencode.ai,category-ai-!cn
@@ -202,6 +205,7 @@ HOST-SUFFIX,pplx.ai,category-ai-!cn
 HOST-SUFFIX,proactivebackend-pa.googleapis.com,category-ai-!cn
 HOST-SUFFIX,qoder.com,category-ai-!cn
 HOST-SUFFIX,robinfrontend-pa.googleapis.com,category-ai-!cn
+HOST-SUFFIX,searchgpt.com,category-ai-!cn
 HOST-SUFFIX,sider.ai,category-ai-!cn
 HOST-SUFFIX,sora.com,category-ai-!cn
 HOST-SUFFIX,spicywriter.com,category-ai-!cn
