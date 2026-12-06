@@ -1,155 +1,152 @@
+trojan = 45.66.134.219:443, password=28d98f761aca9d636f44db62544628eb, over-tls=true, tls-verification=true, tag=🇦🇪 阿联酋 迪拜  45.66.134.219
 shadowsocks = 130.49.189.158:43558, method=chacha20-ietf-poly1305, password=LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=, tag=🇦🇱 阿尔巴尼亚 地拉那¹  130.49.189.158
 shadowsocks = 130.49.189.158:43558, method=chacha20-ietf-poly1305, password=LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=, tag=🇦🇱 阿尔巴尼亚 地拉那²  130.49.189.158
 shadowsocks = 130.49.189.158:43558, method=chacha20-ietf-poly1305, password=LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=, tag=🇦🇱 阿尔巴尼亚 地拉那³  130.49.189.158
 shadowsocks = 130.49.189.158:43558, method=chacha20-ietf-poly1305, password=LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=, tag=🇦🇱 阿尔巴尼亚 地拉那⁴  130.49.189.158
-http = 87.120.103.242:443, over-tls=true, tag=🇦🇱 阿尔巴尼亚 地拉那¹  87.120.103.242
-http = 87.120.103.242:443, over-tls=true, tag=🇦🇱 阿尔巴尼亚 地拉那²  87.120.103.242
+http = 87.120.103.242:443, over-tls=true, tag=🇦🇱 阿尔巴尼亚 地拉那  87.120.103.242
 trojan = 88.218.92.205:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=false, tls-host=0o3vr2n5k2.bpuk2026.top, obfs=wss, obfs-uri=/images, obfs-host=0o3vr2n5k2.bpuk2026.top, tag=🇦🇲 亚美尼亚 叶里温¹  88.218.92.205
 trojan = 88.218.92.205:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=false, tls-host=0o3vr2n5k2.bpuk2026.top, tag=🇦🇲 亚美尼亚 叶里温²  88.218.92.205
 trojan = 88.218.92.205:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=0o3vr2n5k2.bpuk2026.top, obfs=wss, obfs-uri=/images, obfs-host=0o3vr2n5k2.bpuk2026.top, tag=🇦🇲 亚美尼亚 叶里温³  88.218.92.205
-trojan = 88.218.92.205:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=0o3vr2n5k2.bpuk2026.top, tag=🇦🇲 亚美尼亚 叶里温⁴  88.218.92.205
 trojan = 193.219.97.183:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=false, tls-host=uuu-2-8uuu.ccc3cosmo.top, obfs=wss, obfs-uri=/images, obfs-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇦🇹 奥地利 朗根策斯多夫¹  193.219.97.183
 trojan = 193.219.97.183:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=false, tls-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇦🇹 奥地利 朗根策斯多夫²  193.219.97.183
 trojan = 193.219.97.183:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=uuu-2-8uuu.ccc3cosmo.top, obfs=wss, obfs-uri=/images, obfs-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇦🇹 奥地利 朗根策斯多夫³  193.219.97.183
-trojan = 193.219.97.183:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇦🇹 奥地利 朗根策斯多夫⁴  193.219.97.183
+trojan = 193.219.97.183:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=uuu-2-8uuu.ccc3cosmo.top, obfs=wss, obfs-uri=/images, obfs-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇦🇹 奥地利 朗根策斯多夫⁴  193.219.97.183
 shadowsocks = 152.53.1.57:8388, method=chacha20-ietf-poly1305, password=AdawffFMHymlasRb0VOP3HFf7sTG5sJx, tag=🇦🇹 奥地利 维也纳¹  152.53.1.57
 shadowsocks = 152.53.1.57:8388, method=chacha20-ietf-poly1305, password=AdawffFMHymlasRb0VOP3HFf7sTG5sJx, tag=🇦🇹 奥地利 维也纳²  152.53.1.57
 shadowsocks = 152.53.1.57:8388, method=chacha20-ietf-poly1305, password=AdawffFMHymlasRb0VOP3HFf7sTG5sJx, tag=🇦🇹 奥地利 维也纳³  152.53.1.57
 shadowsocks = 152.53.1.57:8388, method=chacha20-ietf-poly1305, password=AdawffFMHymlasRb0VOP3HFf7sTG5sJx, tag=🇦🇹 奥地利 维也纳⁴  152.53.1.57
 shadowsocks = 152.53.1.57:8388, method=chacha20-ietf-poly1305, password=AdawffFMHymlasRb0VOP3HFf7sTG5sJx, tag=🇦🇹 奥地利 维也纳⁵  152.53.1.57
 vmess = 154.47.19.225:1270, method=chacha20-poly1305, password=5c040f1d-45db-43bd-8d46-e4950e433735, aead=true, obfs=over-tls, tls-verification=true, tls-host=xmfhlpy.com, tag=🇦🇹 奥地利 维也纳  154.47.19.225
-http = 146.70.123.98:443, over-tls=true, tag=🇧🇪 比利时 Outer¹  146.70.123.98
-http = 146.70.123.98:443, over-tls=true, tag=🇧🇪 比利时 Outer²  146.70.123.98
-http = 109.204.88.17:443, over-tls=true, tag=🇧🇬 保加利亚 索菲亚¹  109.204.88.17
-http = 109.204.88.17:443, over-tls=true, tag=🇧🇬 保加利亚 索菲亚²  109.204.88.17
+trojan = 35.241.172.224:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=0o3vr2n5k2.bpuk2026.top, obfs=wss, obfs-uri=/images, obfs-host=0o3vr2n5k2.bpuk2026.top, tag=🇧🇪 比利时 Brussels  35.241.172.224
+http = 146.70.123.98:443, over-tls=true, tag=🇧🇪 比利时 Outer  146.70.123.98
+trojan = 193.239.160.134:443, password=humanity, over-tls=true, tls-verification=true, tls-host=www.calmlunch.com, obfs=wss, obfs-uri=/assignment, tag=🇧🇬 保加利亚 索菲亚  193.239.160.134
 shadowsocks = 213.183.63.60:9064, method=aes-256-cfb, password=cp8pRSUAyLhTfVWH, tag=🇧🇬 保加利亚 索菲亚²  213.183.63.60
 shadowsocks = 213.183.63.60:9066, method=aes-256-cfb, password=2KUaE2a8NWTvuCZ3, tag=🇧🇬 保加利亚 索菲亚¹  213.183.63.60
-http = 134.65.17.77:443, username=null, password=null, over-tls=true, tag=🇧🇷 巴西 Vinhedo  134.65.17.77
+shadowsocks = 51.222.12.127:445, method=aes-256-gcm, password=zDNVedRFPQexG9v, tag=🇨🇦 加拿大 Beauharnois  51.222.12.127
 shadowsocks = 51.222.155.113:5601, method=aes-256-gcm, password=Y6R9pAtvxxzmGC, tag=🇨🇦 加拿大 Beauharnois  51.222.155.113
-trojan = 104.248.107.186:2053, password=f426d3c9-fb43-43c0-868b-898dfa451a74, over-tls=true, tls-verification=true, tls-host=likejennie.pages.dev, obfs=wss, obfs-uri=/, tag=🇨🇦 加拿大 多伦多  104.248.107.186
 shadowsocks = 137.184.174.93:8080, method=rc4-md5, password=14fFPrbezE3HDZzsMOr6, tag=🇨🇦 加拿大 多伦多  137.184.174.93
-shadowsocks = 149.22.95.183:443, method=aes-128-gcm, password=shadowsocks, tag=🇨🇦 加拿大 温哥华  149.22.95.183
+trojan = 23.227.38.99:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=false, tls-host=uuu-2-8uuu.ccc3cosmo.top, obfs=wss, obfs-uri=/images, obfs-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇨🇦 加拿大 渥太华  23.227.38.99
 shadowsocks = 51.222.136.236:8882, method=aes-256-gcm, password=kDWvXYZoTBcGkC4, tag=🇨🇦 加拿大 蒙特利尔  51.222.136.236
-shadowsocks = 51.222.141.125:445, method=aes-256-gcm, password=zDNVedRFPQexG9v, tag=🇨🇦 加拿大 蒙特利尔  51.222.141.125
-shadowsocks = 51.79.49.116:8882, method=aes-256-gcm, password=kDWvXYZoTBcGkC4, tag=🇨🇦 加拿大 蒙特利尔  51.79.49.116
-shadowsocks = 186.190.215.251:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇨🇭 瑞士 苏黎世¹  186.190.215.251
-shadowsocks = 186.190.215.251:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇨🇭 瑞士 苏黎世²  186.190.215.251
+trojan = 179.43.156.121:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=44-ml-2.ccc4vortex.top, obfs=wss, obfs-uri=/images, obfs-host=44-ml-2.ccc4vortex.top, tag=🇨🇭 瑞士 吕姆朗  179.43.156.121
+shadowsocks = 186.190.215.251:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇨🇭 瑞士 苏黎世  186.190.215.251
 shadowsocks = 23.166.88.127:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇨🇭 瑞士 苏黎世¹  23.166.88.127
 shadowsocks = 23.166.88.127:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇨🇭 瑞士 苏黎世²  23.166.88.127
 shadowsocks = 23.166.88.127:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇨🇭 瑞士 苏黎世³  23.166.88.127
+shadowsocks = 23.166.88.127:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇨🇭 瑞士 苏黎世⁴  23.166.88.127
 shadowsocks = 79.127.184.104:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇨🇭 瑞士 苏黎世¹  79.127.184.104
 shadowsocks = 79.127.184.104:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇨🇭 瑞士 苏黎世²  79.127.184.104
 shadowsocks = 79.127.184.104:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇨🇭 瑞士 苏黎世³  79.127.184.104
-shadowsocks = 79.127.184.104:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇨🇭 瑞士 苏黎世⁴  79.127.184.104
-http = 102.244.78.61:8090, tag=🇨🇲 喀麦隆 加鲁阿  102.244.78.61
-http = 46.199.75.105:9443, over-tls=true, tag=🇨🇾 塞浦路斯 尼科西亚¹  46.199.75.105
-http = 46.199.75.105:9443, over-tls=true, tag=🇨🇾 塞浦路斯 尼科西亚²  46.199.75.105
-http = 152.233.16.174:9443, password=None, over-tls=true, tag=🇨🇿 捷克 布拉格¹  152.233.16.174
-http = 152.233.16.174:9443, password=None, over-tls=true, tag=🇨🇿 捷克 布拉格²  152.233.16.174
-trojan = 62.171.141.237:2053, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=false, tls-host=44-ml-2.ccc4vortex.top, obfs=wss, obfs-uri=/images, obfs-host=44-ml-2.ccc4vortex.top, tag=🇩🇪 德国 法兰克福¹  62.171.141.237
-trojan = 62.171.141.237:2053, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=false, tls-host=44-ml-2.ccc4vortex.top, tag=🇩🇪 德国 法兰克福²  62.171.141.237
-trojan = 64.226.100.119:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=44-ml-2.ccc4vortex.top, obfs=wss, obfs-uri=/images, obfs-host=44-ml-2.ccc4vortex.top, tag=🇩🇪 德国 法兰克福  64.226.100.119
-trojan = 77.239.98.161:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=0o3vr2n5k2.bpuk2026.top, obfs=wss, obfs-uri=/images, obfs-host=0o3vr2n5k2.bpuk2026.top, tag=🇩🇪 德国 法兰克福  77.239.98.161
-shadowsocks = 8.211.50.195:443, method=2022-blake3-chacha20-poly1305, password=8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, tag=🇩🇪 德国 法兰克福  8.211.50.195
-trojan = 91.99.169.165:8443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=false, tls-host=hkk-2-8hhh.ccc3cosmo.top, obfs=wss, obfs-uri=/images, obfs-host=hkk-2-8hhh.ccc3cosmo.top, tag=🇩🇪 德国 纽伦堡  91.99.169.165
+http = 152.233.16.174:9443, password=None, over-tls=true, tag=🇨🇿 捷克 布拉格  152.233.16.174
+vmess = 111.88.74.167:443, method=chacha20-poly1305, password=db50a20e-7ff5-4e70-948f-17cc9ca7c154, aead=true, obfs=wss, obfs-uri=/api/v1/gpu-stream/socket, obfs-host=renderer-stream-2-62.mirra.now, tls-verification=true, tag=🇩🇪 德国 法兰克福  111.88.74.167
+http = 149.36.50.1:443, password=None, over-tls=true, tag=🇩🇪 德国 法兰克福  149.36.50.1
+http = 158.173.154.4:9002, password=None, over-tls=true, tag=🇩🇪 德国 法兰克福  158.173.154.4
+shadowsocks = 8.220.90.125:443, method=2022-blake3-chacha20-poly1305, password=8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, tag=🇩🇪 德国 法兰克福  8.220.90.125
+vmess = 13.140.28.46:443, method=chacha20-poly1305, password=db50a20e-7ff5-4e70-948f-17cc9ca7c154, aead=true, obfs=wss, obfs-uri=/api/v1/gpu-stream/socket, obfs-host=renderer-stream-2-62.mirra.now, tls-verification=true, tag=🇩🇪 德国 纽伦堡  13.140.28.46
+trojan = 167.233.92.34:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=uuu-2-8uuu.ccc3cosmo.top, obfs=wss, obfs-uri=/images, obfs-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇩🇪 德国 纽伦堡  167.233.92.34
+vmess = 5.75.150.23:443, method=chacha20-poly1305, password=6b7cbc41-fb80-41a8-8eb6-b5bdb0e86147, aead=true, tag=🇩🇪 德国 纽伦堡  5.75.150.23
+trojan = 46.36.219.229:8443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=uuu-2-8uuu.ccc3cosmo.top, obfs=wss, obfs-uri=/images, obfs-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇪🇪 爱沙尼亚 约赫维  46.36.219.229
+trojan = 5.101.180.125:8443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=uuu-2-8uuu.ccc3cosmo.top, obfs=wss, obfs-uri=/images, obfs-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇪🇪 爱沙尼亚 约赫维  5.101.180.125
+trojan = 5.45.119.170:8443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=uuu-2-8uuu.ccc3cosmo.top, obfs=wss, obfs-uri=/images, obfs-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇪🇪 爱沙尼亚 约赫维  5.45.119.170
 shadowsocks = 38.54.59.102:443, method=aes-256-gcm, password=pKEW8JPByTVTLtM, tag=🇪🇬 埃及 开罗  38.54.59.102
 shadowsocks = 108.181.121.170:443, method=chacha20-ietf-poly1305, password=qItG8SueYQcP, tag=🇪🇸 西班牙 巴塞罗那¹  108.181.121.170
 shadowsocks = 108.181.121.170:443, method=chacha20-ietf-poly1305, password=qItG8SueYQcP, tag=🇪🇸 西班牙 巴塞罗那²  108.181.121.170
-shadowsocks = 5.188.181.201:9001, method=aes-256-cfb, password=UkXRsXvR6buDMG2Y, tag=🇪🇸 西班牙 马德里¹  5.188.181.201
-shadowsocks = 5.188.181.201:9003, method=aes-256-cfb, password=JdmRK9gMEqFgs8nP, tag=🇪🇸 西班牙 马德里⁵  5.188.181.201
-shadowsocks = 5.188.181.201:9029, method=aes-256-cfb, password=dU3DSNS8wYPXzEKw, tag=🇪🇸 西班牙 马德里³  5.188.181.201
-shadowsocks = 5.188.181.201:9037, method=aes-256-cfb, password=TN2YqghxeFDKZfLU, tag=🇪🇸 西班牙 马德里⁴  5.188.181.201
-shadowsocks = 5.188.181.201:9041, method=aes-256-cfb, password=U6qnYRhfyDmn8sgn, tag=🇪🇸 西班牙 马德里²  5.188.181.201
+shadowsocks = 5.188.181.201:9003, method=aes-256-cfb, password=JdmRK9gMEqFgs8nP, tag=🇪🇸 西班牙 马德里⁴  5.188.181.201
+shadowsocks = 5.188.181.201:9011, method=aes-256-cfb, password=M3t2ZEQcMGRWBjRa, tag=🇪🇸 西班牙 马德里³  5.188.181.201
+shadowsocks = 5.188.181.201:9019, method=aes-256-cfb, password=GA9KzeEgvfxNrgmM, tag=🇪🇸 西班牙 马德里²  5.188.181.201
+shadowsocks = 5.188.181.201:9030, method=aes-256-cfb, password=GeregetR8cvQHzYr, tag=🇪🇸 西班牙 马德里⁷  5.188.181.201
+shadowsocks = 5.188.181.201:9031, method=aes-256-cfb, password=BwcAUZk8hUFAkDGN, tag=🇪🇸 西班牙 马德里⁶  5.188.181.201
+shadowsocks = 5.188.181.201:9037, method=aes-256-cfb, password=TN2YqghxeFDKZfLU, tag=🇪🇸 西班牙 马德里¹  5.188.181.201
+shadowsocks = 5.188.181.201:9054, method=aes-256-cfb, password=VcFuyXvND2yQWSFY, tag=🇪🇸 西班牙 马德里⁵  5.188.181.201
 shadowsocks = 213.176.92.148:40647, method=aes-256-gcm, password=DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=, tag=🇫🇮 芬兰 赫尔辛基¹  213.176.92.148
 shadowsocks = 213.176.92.148:40647, method=aes-256-gcm, password=DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=, tag=🇫🇮 芬兰 赫尔辛基²  213.176.92.148
+vmess = 95.81.126.119:443, method=chacha20-poly1305, password=db50a20e-7ff5-4e70-948f-17cc9ca7c154, aead=true, obfs=wss, obfs-uri=/api/v1/gpu-stream/socket, obfs-host=renderer-stream-2-62.mirra.now, tls-verification=true, tag=🇫🇮 芬兰 赫尔辛基  95.81.126.119
 shadowsocks = 167.17.64.175:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇫🇷 法国 巴黎¹  167.17.64.175
 shadowsocks = 167.17.64.175:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇫🇷 法国 巴黎²  167.17.64.175
 shadowsocks = 167.17.64.27:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇫🇷 法国 巴黎  167.17.64.27
 vmess = 2001:bc8:32d7:1a9::3:18901, method=chacha20-poly1305, password=3a966d20-7b9d-48cc-ba2c-8d38161b6d3a, aead=true, obfs=ws, obfs-uri=/github.com/Alvin9999-newpac/fanqiang?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM#TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM, tag=🇫🇷 法国 巴黎  2001:bc8:32d7:1a9::3
-shadowsocks = 38.109.228.110:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇫🇷 法国 巴黎  38.109.228.110
-shadowsocks = 141.98.101.178:443, method=aes-128-gcm, password=shadowsocks, tag=🇬🇧 英国 Stretford  141.98.101.178
-shadowsocks = 141.98.101.181:443, method=aes-128-gcm, password=shadowsocks, tag=🇬🇧 英国 Stretford  141.98.101.181
-shadowsocks = 198.244.201.129:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇬🇧 英国 伦敦  198.244.201.129
-trojan = 46.250.244.12:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=false, tls-host=44-ml-2.ccc4vortex.top, tag=🇬🇧 英国 伦敦  46.250.244.12
+shadowsocks = 38.109.228.110:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇫🇷 法国 巴黎¹  38.109.228.110
+shadowsocks = 38.109.228.110:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇫🇷 法国 巴黎²  38.109.228.110
+shadowsocks = 57.129.138.142:8080, method=chacha20-ietf-poly1305, password=3trhawxytex6gj93, tag=🇬🇧 英国 Bexley  57.129.138.142
 shadowsocks = 82.110.60.9:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇬🇧 英国 伦敦  82.110.60.9
-shadowsocks = 142.202.51.22:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇬🇧 英国 倫敦金融城  142.202.51.22
+shadowsocks = 89.125.151.127:443, method=chacha20-ietf-poly1305, password=2RXtncRmxOCPnNJvr9E2Ko, tag=🇬🇧 英国 伦敦  89.125.151.127
+shadowsocks = 94.156.250.148:7001, method=aes-256-gcm, password=RexnBgU7EV5ADxG, tag=🇬🇧 英国 伦敦金融城  94.156.250.148
+shadowsocks = 38.114.120.221:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇬🇧 英国 倫敦金融城  38.114.120.221
+trojan = 151.101.56.7:443, password=MiTiVPN, over-tls=true, tls-verification=true, tls-host=ssl.fastly.com, obfs=wss, obfs-uri=/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/D-e2@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN, obfs-host=mitivpn---ss--s---mitivpn-2.global.ssl.fastly.net, tag=🇬🇧 英国 曼彻斯特¹  151.101.56.7
+trojan = 151.101.56.7:443, password=MiTiVPN, over-tls=true, tls-verification=true, tls-host=ssl.fastly.com, obfs=wss, obfs-uri=/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/D-e2@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN, obfs-host=mitivpn-mitivpn-mitivpn-bb-mitivpn-mitivpn--mitivpn.global.ssl.fastly.net, tag=🇬🇧 英国 曼彻斯特²  151.101.56.7
 http = 149.22.85.65:443, over-tls=true, tag=🇬🇷 希腊 雅典  149.22.85.65
-trojan = 219.76.13.180:443, password=F3CSSRxD8uljgF73IAn34C3aE9wSqAzZDp5ZOCpxDBRacNYelOYayKTe826Xy0, over-tls=true, tls-verification=true, tls-host=stutter.freetrade.link, tag=🇭🇰 香港 中环  219.76.13.180
-trojan = 23.147.232.7:2096, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=false, tls-host=hkk-2-8hhh.ccc3cosmo.top, obfs=wss, obfs-uri=/images, obfs-host=hkk-2-8hhh.ccc3cosmo.top, tag=🇭🇰 香港 葵涌¹  23.147.232.7
-trojan = 23.147.232.7:2096, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=hkk-2-8hhh.ccc3cosmo.top, tag=🇭🇰 香港 葵涌²  23.147.232.7
+trojan = 23.147.232.7:2096, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=false, tls-host=hkk-2-8hhh.ccc3cosmo.top, obfs=wss, obfs-uri=/images, obfs-host=hkk-2-8hhh.ccc3cosmo.top, tag=🇭🇰 香港 葵涌  23.147.232.7
+vmess = 47.244.120.197:23026, method=chacha20-poly1305, password=b9de1bc9-baa7-41ac-86f7-ccd59695cb21, aead=true, obfs=ws, obfs-uri=/arki, obfs-host=47.244.120.197, tag=🇭🇰 香港 香港¹  47.244.120.197
+shadowsocks = 91.149.236.53:443, method=chacha20-ietf-poly1305, password=OCgJS1e4uikcNpqiu0hcf1, tag=🇭🇰 香港 香港  91.149.236.53
 http = 149.88.96.12:443, over-tls=true, tag=🇮🇪 爱尔兰 都柏林  149.88.96.12
 http = 18.200.158.139:443, over-tls=true, tag=🇮🇪 爱尔兰 都柏林  18.200.158.139
 http = 34.249.214.108:443, over-tls=true, tag=🇮🇪 爱尔兰 都柏林  34.249.214.108
-shadowsocks = 202.50.253.27:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹 意大利 米兰¹  202.50.253.27
-shadowsocks = 202.50.253.27:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹 意大利 米兰²  202.50.253.27
-shadowsocks = 202.50.253.36:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹 意大利 米兰¹  202.50.253.36
-shadowsocks = 202.50.253.36:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹 意大利 米兰²  202.50.253.36
+shadowsocks = 202.50.253.18:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹 意大利 米兰  202.50.253.18
+shadowsocks = 202.50.253.27:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹 意大利 米兰  202.50.253.27
 shadowsocks = 202.50.253.45:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹 意大利 米兰  202.50.253.45
-shadowsocks = 202.50.253.81:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹 意大利 米兰¹  202.50.253.81
-shadowsocks = 202.50.253.81:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹 意大利 米兰²  202.50.253.81
-shadowsocks = 149.22.87.241:443, method=aes-128-gcm, password=shadowsocks, tag=🇯🇵 日本 东京  149.22.87.241
+shadowsocks = 202.50.253.63:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹 意大利 米兰  202.50.253.63
+shadowsocks = 202.50.253.72:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹 意大利 米兰  202.50.253.72
+shadowsocks = 202.50.253.81:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹 意大利 米兰  202.50.253.81
+shadowsocks = 202.50.253.90:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹 意大利 米兰  202.50.253.90
 shadowsocks = 84.247.155.196:80, method=aes-256-gcm, password=3eOFeNssde7PYYMv, tag=🇯🇵 日本 东京  84.247.155.196
-trojan = 35.78.169.69:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=false, tls-host=uuu-2-8uuu.ccc3cosmo.top, obfs=wss, obfs-uri=/images, obfs-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇯🇵 日本 東京都  35.78.169.69
+trojan = 35.78.169.69:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=false, tls-host=uuu-2-8uuu.ccc3cosmo.top, obfs=wss, obfs-uri=/images, obfs-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇯🇵 日本 東京都¹  35.78.169.69
+trojan = 35.78.169.69:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=uuu-2-8uuu.ccc3cosmo.top, obfs=wss, obfs-uri=/images, obfs-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇯🇵 日本 東京都²  35.78.169.69
+trojan = 35.78.169.69:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=uuu-2-8uuu.ccc3cosmo.top, obfs=wss, obfs-uri=/images, obfs-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇯🇵 日本 東京都³  35.78.169.69
 shadowsocks = 211.233.33.228:8388, method=aes-256-gcm, password=qpowi_vip_tunnel_2026_secure, tag=🇰🇷 韩国 光明市¹  211.233.33.228
 shadowsocks = 211.233.33.228:8388, method=aes-256-gcm, password=qpowi_vip_tunnel_2026_secure, tag=🇰🇷 韩国 光明市²  211.233.33.228
 shadowsocks = 195.238.126.20:9001, method=aes-256-cfb, password=UkXRsXvR6buDMG2Y, tag=🇱🇹 立陶宛 维尔纽斯  195.238.126.20
 shadowsocks = 109.248.148.141:11471, method=aes-128-gcm, password=EE2VWeKohIwTx6HGOo1X2p1jjNAUfRWS, tag=🇱🇻 拉脱维亚 里加  109.248.148.141
 shadowsocks = 185.135.86.175:9036, method=aes-256-cfb, password=hbtvgUz5uNYyB3Rf, tag=🇱🇻 拉脱维亚 里加  185.135.86.175
+trojan = 94.183.191.227:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=hkk-2-8hhh.ccc3cosmo.top, obfs=wss, obfs-uri=/images, obfs-host=hkk-2-8hhh.ccc3cosmo.top, tag=🇱🇻 拉脱维亚 里加  94.183.191.227
 trojan = 5.181.158.96:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=false, tls-host=uuu-2-8uuu.ccc3cosmo.top, obfs=wss, obfs-uri=/images, obfs-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇲🇩 摩尔多瓦 基希讷乌¹  5.181.158.96
 trojan = 5.181.158.96:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=false, tls-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇲🇩 摩尔多瓦 基希讷乌²  5.181.158.96
 trojan = 5.181.158.96:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=uuu-2-8uuu.ccc3cosmo.top, obfs=wss, obfs-uri=/images, obfs-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇲🇩 摩尔多瓦 基希讷乌³  5.181.158.96
-trojan = 5.181.158.96:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇲🇩 摩尔多瓦 基希讷乌⁴  5.181.158.96
-trojan = 45.64.22.55:443, password=NqYpxKxB8A5jnDaISe834lAOaTwEOYzCeSD7CSZyFa0C3ypcR2F9XD3ug36lZR, over-tls=true, tls-verification=true, tls-host=pbvre.freetrade.link, tag=🇲🇴 澳门 卓家村²  45.64.22.55
 trojan = 45.64.22.55:443, password=Ty33ylFA4u6A5e0NE3wRFp3DIa8lZOzC87CeKnxYgpSOSa2ZaXBjDDSY9qCcxR, over-tls=true, tls-verification=true, tls-host=flowery.meijireform.com, tag=🇲🇴 澳门 卓家村³  45.64.22.55
-trojan = 216.238.79.83:8443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=false, tls-host=uuu-2-8uuu.ccc3cosmo.top, obfs=wss, obfs-uri=/images, obfs-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇲🇽 墨西哥 克雷塔罗  216.238.79.83
-trojan = 131.196.254.151:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=false, tls-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇲🇽 墨西哥 梅里达¹  131.196.254.151
-trojan = 131.196.254.151:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇲🇽 墨西哥 梅里达²  131.196.254.151
-trojan = 131.196.254.151:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=uuu-2-8uuu.ccc3cosmo.top, obfs=wss, obfs-uri=/images, obfs-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇲🇽 墨西哥 梅里达³  131.196.254.151
-trojan = 47.250.81.46:2087, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=uuu-2-8uuu.ccc3cosmo.top, obfs=wss, obfs-uri=/images, obfs-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇲🇾 马来西亚 吉隆坡¹  47.250.81.46
-trojan = 47.250.81.46:2087, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=false, tls-host=uuu-2-8uuu.ccc3cosmo.top, obfs=wss, obfs-uri=/images, obfs-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇲🇾 马来西亚 吉隆坡²  47.250.81.46
-trojan = 47.250.81.46:2087, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=false, tls-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇲🇾 马来西亚 吉隆坡³  47.250.81.46
+trojan = 216.238.79.83:8443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=false, tls-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇲🇽 墨西哥 克雷塔罗¹  216.238.79.83
+trojan = 216.238.79.83:8443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=false, tls-host=uuu-2-8uuu.ccc3cosmo.top, obfs=wss, obfs-uri=/images, obfs-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇲🇽 墨西哥 克雷塔罗²  216.238.79.83
+trojan = 216.238.79.83:8443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=uuu-2-8uuu.ccc3cosmo.top, obfs=wss, obfs-uri=/images, obfs-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇲🇽 墨西哥 克雷塔罗³  216.238.79.83
+trojan = 131.196.254.151:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=false, tls-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇲🇽 墨西哥 梅里达  131.196.254.151
+trojan = 47.250.81.46:2087, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=false, tls-host=uuu-2-8uuu.ccc3cosmo.top, obfs=wss, obfs-uri=/images, obfs-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇲🇾 马来西亚 吉隆坡¹  47.250.81.46
+trojan = 47.250.81.46:2087, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=uuu-2-8uuu.ccc3cosmo.top, obfs=wss, obfs-uri=/images, obfs-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇲🇾 马来西亚 吉隆坡²  47.250.81.46
+trojan = 47.250.81.46:2087, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=uuu-2-8uuu.ccc3cosmo.top, obfs=wss, obfs-uri=/images, obfs-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇲🇾 马来西亚 吉隆坡³  47.250.81.46
+trojan = 47.250.81.46:2087, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=false, tls-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇲🇾 马来西亚 吉隆坡⁴  47.250.81.46
 trojan = 47.250.84.25:443, password=5931134d1cde66bf83a54acdfebe7ab2, over-tls=true, tls-verification=true, tag=🇲🇾 马来西亚 吉隆坡¹  47.250.84.25
 trojan = 47.250.84.25:443, password=5931134d1cde66bf83a54acdfebe7ab2, over-tls=true, tls-verification=true, tag=🇲🇾 马来西亚 吉隆坡²  47.250.84.25
-trojan = 47.250.84.25:443, password=5931134d1cde66bf83a54acdfebe7ab2, over-tls=true, tls-verification=true, tag=🇲🇾 马来西亚 吉隆坡³  47.250.84.25
 shadowsocks = 47.254.200.156:443, method=aes-256-cfb, password=amazonskr05, tag=🇲🇾 马来西亚 吉隆坡  47.254.200.156
-shadowsocks = 172.99.188.99:7001, method=aes-256-gcm, password=RexnBgU7EV5ADxG, tag=🇳🇱 荷兰 阿姆斯特丹  172.99.188.99
-shadowsocks = 193.29.139.235:443, method=chacha20-ietf-poly1305, password=oZIoA69Q8yhcQV8ka3Pa3A, tag=🇳🇱 荷兰 阿姆斯特丹  193.29.139.235
-shadowsocks = 82.38.31.182:8080, method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ, tag=🇳🇱 荷兰 阿姆斯特丹  82.38.31.182
-shadowsocks = 82.38.31.205:8080, method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ, tag=🇳🇱 荷兰 阿姆斯特丹  82.38.31.205
-shadowsocks = 82.38.31.207:8080, method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ, tag=🇳🇱 荷兰 阿姆斯特丹  82.38.31.207
+shadowsocks = 193.29.139.147:8080, method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ, tag=🇳🇱 荷兰 阿姆斯特丹  193.29.139.147
+shadowsocks = 213.176.16.147:1080, method=chacha20-ietf-poly1305, password=h4DvY5AJqopnzop4dSuyaegyGqOKNkNz, tag=🇳🇱 荷兰 阿姆斯特丹  213.176.16.147
+shadowsocks = 82.38.31.162:443, method=chacha20-ietf-poly1305, password=oZIoA69Q8yhcQV8ka3Pa3A, tag=🇳🇱 荷兰 阿姆斯特丹  82.38.31.162
+shadowsocks = 82.38.31.178:8080, method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ, tag=🇳🇱 荷兰 阿姆斯特丹  82.38.31.178
+shadowsocks = 82.38.31.199:8080, method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ, tag=🇳🇱 荷兰 阿姆斯特丹  82.38.31.199
+shadowsocks = 82.38.31.205:8080, method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ, tag=🇳🇱 荷兰 阿姆斯特丹¹  82.38.31.205
+shadowsocks = 82.38.31.205:8080, method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ, tag=🇳🇱 荷兰 阿姆斯特丹²  82.38.31.205
 shadowsocks = 82.38.31.217:8080, method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ, tag=🇳🇱 荷兰 阿姆斯特丹  82.38.31.217
-shadowsocks = 82.38.31.35:8080, method=chacha20-ietf-poly1305, password=oZIoA69Q8yhcQV8ka3Pa3A, tag=🇳🇱 荷兰 阿姆斯特丹  82.38.31.35
-http = 84.17.47.147:9002, username=null, password=null, over-tls=true, tag=🇳🇱 荷兰 阿姆斯特丹  84.17.47.147
+http = 84.17.47.125:9002, username=null, password=null, over-tls=true, tag=🇳🇱 荷兰 阿姆斯特丹  84.17.47.125
 shadowsocks = 217.30.10.44:9095, method=aes-256-cfb, password=N7j3pdTYkKmsy8CR, tag=🇵🇱 波兰 华沙  217.30.10.44
 http = 193.176.84.24:9002, password=None, over-tls=true, tag=🇷🇴 罗马尼亚 布加勒斯特  193.176.84.24
-http = 193.176.84.25:9002, over-tls=true, tag=🇷🇴 罗马尼亚 布加勒斯特  193.176.84.25
-http = 193.176.84.26:9002, over-tls=true, tag=🇷🇴 罗马尼亚 布加勒斯特¹  193.176.84.26
-http = 193.176.84.26:9002, over-tls=true, tag=🇷🇴 罗马尼亚 布加勒斯特²  193.176.84.26
-http = 193.176.84.31:9002, username=null, password=null, over-tls=true, tag=🇷🇴 罗马尼亚 布加勒斯特  193.176.84.31
-http = 193.176.84.33:9002, over-tls=true, tag=🇷🇴 罗马尼亚 布加勒斯特  193.176.84.33
-http = 193.176.84.36:9002, over-tls=true, tag=🇷🇴 罗马尼亚 布加勒斯特¹  193.176.84.36
-http = 193.176.84.36:9002, over-tls=true, tag=🇷🇴 罗马尼亚 布加勒斯特²  193.176.84.36
-http = 193.176.84.39:9002, over-tls=true, tag=🇷🇴 罗马尼亚 布加勒斯特  193.176.84.39
-http = 193.176.84.40:9002, over-tls=true, tag=🇷🇴 罗马尼亚 布加勒斯特  193.176.84.40
 shadowsocks = 138.199.55.243:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇸🇪 瑞典 斯德哥尔摩¹  138.199.55.243
 shadowsocks = 138.199.55.243:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇸🇪 瑞典 斯德哥尔摩²  138.199.55.243
+trojan = 89.22.233.52:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=uuu-2-8uuu.ccc3cosmo.top, obfs=wss, obfs-uri=/images, obfs-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇸🇪 瑞典 斯德哥尔摩  89.22.233.52
+shadowsocks = 149.88.106.74:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇸🇬 新加坡 新加坡¹  149.88.106.74
+shadowsocks = 149.88.106.74:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇸🇬 新加坡 新加坡²  149.88.106.74
 shadowsocks = 149.88.107.47:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇸🇬 新加坡 新加坡¹  149.88.107.47
 shadowsocks = 149.88.107.47:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇸🇬 新加坡 新加坡²  149.88.107.47
-trojan = 173.234.15.84:48994, password=Z5lvhmLqSc, over-tls=true, tls-verification=true, tls-host=173.234.15.84, tag=🇸🇬 新加坡 新加坡  173.234.15.84
-trojan = 206.189.146.48:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=uuu-2-8uuu.ccc3cosmo.top, obfs=wss, obfs-uri=/images, obfs-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇸🇬 新加坡 新加坡¹  206.189.146.48
-trojan = 206.189.146.48:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇸🇬 新加坡 新加坡²  206.189.146.48
-trojan = 206.189.151.133:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=hkk-2-8hhh.ccc3cosmo.top, tag=🇸🇬 新加坡 新加坡  206.189.151.133
+shadowsocks = 149.88.107.74:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇸🇬 新加坡 新加坡  149.88.107.74
+trojan = 165.245.181.78:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=false, tls-host=hkk-2-8hhh.ccc3cosmo.top, tag=🇸🇬 新加坡 新加坡  165.245.181.78
+trojan = 178.128.20.158:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=uuu-2-8uuu.ccc3cosmo.top, obfs=wss, obfs-uri=/images, obfs-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇸🇬 新加坡 新加坡  178.128.20.158
+trojan = 206.189.146.48:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=false, tls-host=uuu-2-8uuu.ccc3cosmo.top, obfs=wss, obfs-uri=/images, obfs-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇸🇬 新加坡 新加坡  206.189.146.48
+trojan = 209.97.161.7:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=0o3vr2n5k2.bpuk2026.top, obfs=wss, obfs-uri=/images, obfs-host=0o3vr2n5k2.bpuk2026.top, tag=🇸🇬 新加坡 新加坡  209.97.161.7
+shadowsocks = 194.87.41.228:443, method=chacha20-ietf-poly1305, password=JU2q16VbzePsdasZEbPXWT, tag=🇹🇷 土耳其 伊斯坦布尔  194.87.41.228
 trojan = 85.237.207.141:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=44-ml-2.ccc4vortex.top, obfs=wss, obfs-uri=/images, obfs-host=44-ml-2.ccc4vortex.top, tag=🇹🇼 台湾 台北市¹  85.237.207.141
 trojan = 85.237.207.141:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=false, tls-host=44-ml-2.ccc4vortex.top, obfs=wss, obfs-uri=/images, obfs-host=44-ml-2.ccc4vortex.top, tag=🇹🇼 台湾 台北市²  85.237.207.141
 trojan = 85.237.207.141:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=false, tls-host=44-ml-2.ccc4vortex.top, tag=🇹🇼 台湾 台北市³  85.237.207.141
 trojan = 85.237.207.141:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=44-ml-2.ccc4vortex.top, obfs=wss, obfs-uri=/images, obfs-host=44-ml-2.ccc4vortex.top, tag=🇹🇼 台湾 台北市⁴  85.237.207.141
-trojan = 85.237.207.141:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=44-ml-2.ccc4vortex.top, tag=🇹🇼 台湾 台北市⁵  85.237.207.141
-shadowsocks = 149.40.57.138:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇺🇸 美国 亚特兰大  149.40.57.138
-trojan = 132.243.28.205:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇺🇸 美国 洛杉矶  132.243.28.205
+trojan = 85.237.207.141:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=true, tls-host=44-ml-2.ccc4vortex.top, obfs=wss, obfs-uri=/images, obfs-host=44-ml-2.ccc4vortex.top, tag=🇹🇼 台湾 台北市⁵  85.237.207.141
+shadowsocks = 38.121.43.18:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇺🇸 美国 亚特兰大  38.121.43.18
+shadowsocks = 185.230.230.18:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇺🇸 美国 华盛顿特区  185.230.230.18
 trojan = 141.98.41.80:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=false, tls-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇺🇸 美国 洛杉矶  141.98.41.80
 trojan = 172.86.126.128:443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, over-tls=true, tls-verification=false, tls-host=uuu-2-8uuu.ccc3cosmo.top, obfs=wss, obfs-uri=/images, obfs-host=uuu-2-8uuu.ccc3cosmo.top, tag=🇺🇸 美国 洛杉矶  172.86.126.128
-http = 172.64.68.89:443, over-tls=true, tag=🇺🇸 美国 纽华克  172.64.68.89
-shadowsocks = 84.20.27.183:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇺🇸 美国 迈阿密  84.20.27.183
+shadowsocks = 2607:f5b4:88:105:1c00:eaff:fe00:3e1:61022, method=2022-blake3-aes-256-gcm, password=wYDENH7p7XczzW9SBTH9qyqJTcBWIjCQKmzJi16IFas=:bqbB5Ux1ON6Mzj3C5ilVpuJ3git7WU9gfaoi3HSvfa0=, tag=🇺🇸 美国 洛杉矶  2607:f5b4:88:105:1c00:eaff:fe00:3e1
+http = 45.150.164.18:8443, over-tls=true, tag=🇺🇸 美国 西雅图  45.150.164.18
 shadowsocks = 102.133.165.160:16233, method=chacha20-ietf-poly1305, password=Xsy8Ox4yOV3xLlpxtjzs3X, tag=🇿🇦 南非 约翰内斯堡¹  102.133.165.160
 shadowsocks = 102.133.165.160:16233, method=chacha20-ietf-poly1305, password=Xsy8Ox4yOV3xLlpxtjzs3X, tag=🇿🇦 南非 约翰内斯堡²  102.133.165.160
 shadowsocks = 102.133.165.160:16233, method=chacha20-ietf-poly1305, password=Xsy8Ox4yOV3xLlpxtjzs3X, tag=🇿🇦 南非 约翰内斯堡³  102.133.165.160
