@@ -1,13 +1,11 @@
 🇦🇪 阿联酋 富吉拉¹  95.174.68.188 = VLESS,95.174.68.188,14430,"965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",transport=ws, path=/vless, host=95.174.68.188, over-tls=false, sni=95.174.68.188
 🇦🇪 阿联酋 富吉拉²  95.174.68.188 = VLESS,95.174.68.188,14430,"965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",transport=ws, path=/vless, host=95.174.68.188, over-tls=false, sni=95.174.68.188
+🇦🇪 阿联酋 迪拜  128.254.186.163 = Hysteria2,128.254.186.163,13337,"900c8c92-1979-4c7c-8f2f-63e87d53d8fe", sni=mother-earth.fyi
 🇦🇪 阿联酋 迪拜  128.254.186.190 = Hysteria2,128.254.186.190,13337,"900c8c92-1979-4c7c-8f2f-63e87d53d8fe", sni=mother-earth.fyi, alpn="h3"
 🇦🇪 阿联酋 迪拜  128.254.186.38 = Hysteria2,128.254.186.38,13337,"900c8c92-1979-4c7c-8f2f-63e87d53d8fe", sni=mother-earth.fyi
 🇦🇪 阿联酋 迪拜¹  144.31.130.140 = VLESS,144.31.130.140,443,"4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=ae1.nfnpx.online, public-key="nvdzu8ldQpQG4mvSQO9qOaePyHmaezdqB7VI80y4sFo", short-id=eda3fdbedf69a6a3
-🇦🇪 阿联酋 迪拜²  144.31.130.140 = VLESS,144.31.130.140,443,"4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=ae1.nfnpx.online, public-key="nvdzu8ldQpQG4mvSQO9qOaePyHmaezdqB7VI80y4sFo", short-id=eda3fdbedf69a6a3
-🇦🇪 阿联酋 迪拜³  144.31.130.140 = VLESS,144.31.130.140,443,"4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=ae1.nfnpx.online, public-key="nvdzu8ldQpQG4mvSQO9qOaePyHmaezdqB7VI80y4sFo", short-id=eda3fdbedf69a6a3
-🇦🇪 阿联酋 迪拜⁴  144.31.130.140 = VLESS,144.31.130.140,443,"4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=ae1.nfnpx.online
-🇦🇪 阿联酋 迪拜¹  84.235.244.108 = VLESS,84.235.244.108,22573,"39947382-3212-41c9-bc3a-589574ac8b23",transport=ws, path=/, host=uae.unixzone.us, over-tls=false, sni=uae.unixzone.us
-🇦🇪 阿联酋 迪拜²  84.235.244.108 = VLESS,84.235.244.108,22573,"39947382-3212-41c9-bc3a-589574ac8b23",transport=ws, path=/, host=uae.unixzone.us, over-tls=false, sni=uae.unixzone.us
+🇦🇪 阿联酋 迪拜²  144.31.130.140 = VLESS,144.31.130.140,443,"4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=ae1.nfnpx.online
+🇦🇪 阿联酋 迪拜  84.235.244.108 = VLESS,84.235.244.108,22573,"39947382-3212-41c9-bc3a-589574ac8b23",transport=ws, path=/, host=uae.unixzone.us, over-tls=false, sni=uae.unixzone.us
 🇦🇱 阿尔巴尼亚 地拉那¹  130.49.189.158 = Shadowsocks,130.49.189.158,43558,chacha20-ietf-poly1305,"LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog="
 🇦🇱 阿尔巴尼亚 地拉那²  130.49.189.158 = Shadowsocks,130.49.189.158,43558,chacha20-ietf-poly1305,"LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog="
 🇦🇱 阿尔巴尼亚 地拉那³  130.49.189.158 = Shadowsocks,130.49.189.158,43558,chacha20-ietf-poly1305,"LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog="
@@ -17,51 +15,42 @@
 🇦🇹 奥地利 维也纳³  152.53.1.57 = Shadowsocks,152.53.1.57,8388,chacha20-ietf-poly1305,"AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
 🇦🇹 奥地利 维也纳⁴  152.53.1.57 = Shadowsocks,152.53.1.57,8388,chacha20-ietf-poly1305,"AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
 🇦🇹 奥地利 维也纳⁵  152.53.1.57 = Shadowsocks,152.53.1.57,8388,chacha20-ietf-poly1305,"AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
-🇦🇹 奥地利 维也纳  152.53.45.247 = VLESS,152.53.45.247,443,"0bb8b560-b056-4245-8b9d-231a0a78c54b",transport=ws, path=/0bb8b560-b056-4245-8b9d-231a0a78c54b, host=vip.freevpn.cloudns.biz, over-tls=true, sni=vip.freevpn.cloudns.biz
 🇦🇹 奥地利 维也纳  154.47.19.225 = VMess,154.47.19.225,1270,auto,"5c040f1d-45db-43bd-8d46-e4950e433735",transport=tcp, alterId=0, over-tls=true, sni=xmfhlpy.com
-🇦🇹 奥地利 维也纳  159.195.248.130 = VLESS,159.195.248.130,443,"0bb8b560-b056-4245-8b9d-231a0a78c54b",transport=ws, path=/0bb8b560-b056-4245-8b9d-231a0a78c54b, host=vip.freevpn.cloudns.biz, over-tls=true, sni=vip.freevpn.cloudns.biz
+🇦🇺 澳大利亚 堪培拉¹  196.242.10.64 = VLESS,196.242.10.64,443,"f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=805c0et.il1.safetunn.shop, public-key="_PmAltJdmbTFK8AH3rdXjDki7uCLFhfQ3ZNdTY3lUjQ", short-id=f29a40c384d08fe7
 🇦🇺 澳大利亚 堪培拉²  196.242.10.64 = VLESS,196.242.10.64,443,"f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=805c0et.il1.safetunn.shop, public-key="_PmAltJdmbTFK8AH3rdXjDki7uCLFhfQ3ZNdTY3lUjQ", short-id=f29a40c384d08fe7
 🇦🇺 澳大利亚 堪培拉³  196.242.10.64 = VLESS,196.242.10.64,443,"f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=805c0et.il1.safetunn.shop, public-key="_PmAltJdmbTFK8AH3rdXjDki7uCLFhfQ3ZNdTY3lUjQ", short-id=f29a40c384d08fe7
-🇦🇺 澳大利亚 堪培拉⁵  196.242.10.64 = VLESS,196.242.10.64,443,"f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=805c0et.il1.safetunn.shop
+🇦🇺 澳大利亚 堪培拉⁶  196.242.10.64 = VLESS,196.242.10.64,443,"f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=805c0et.il1.safetunn.shop
 🇦🇺 澳大利亚 悉尼  192.9.179.140 = Hysteria2,192.9.179.140,51000,"8b1faf91-b14b-49fb-8b48-5e836d1969ce", sni=cn.cremedelamer.com, skip-cert-verify=true
-🇧🇭 巴林 麦纳麦  185.253.117.147 = VLESS,185.253.117.147,443,"0bb8b560-b056-4245-8b9d-231a0a78c54b",transport=ws, path=/0bb8b560-b056-4245-8b9d-231a0a78c54b, host=vip.freevpn.cloudns.biz, over-tls=true, sni=vip.freevpn.cloudns.biz
 🇧🇷 巴西 圣保罗¹  108.158.198.2 = VLESS,108.158.198.2,443,"7a42d986-f0b8-46e7-82cf-9516e168a613",transport=ws, path=/, host=dkfsoyk9ju2as.cloudfront.net, over-tls=true, sni=dkfsoyk9ju2as.cloudfront.net
 🇧🇷 巴西 圣保罗²  108.158.198.2 = VLESS,108.158.198.2,443,"7a42d986-f0b8-46e7-82cf-9516e168a613",transport=ws, path=/fp=chrome, host=dkfsoyk9ju2as.cloudfront.net, over-tls=true, sni=dkfsoyk9ju2as.cloudfront.net
-🇨🇦 加拿大 Beauharnois  51.222.155.32 = Shadowsocks,51.222.155.32,5003,aes-256-gcm,"g5MeD6Ft3CWlJId"
-🇨🇦 加拿大 多伦多²  104.248.107.186 = VLESS,104.248.107.186,443,"0bb8b560-b056-4245-8b9d-231a0a78c54b",transport=ws, path=/0bb8b560-b056-4245-8b9d-231a0a78c54b, host=vip.freevpn.cloudns.biz, over-tls=true, sni=vip.freevpn.cloudns.biz
-🇨🇦 加拿大 多伦多¹  104.248.107.186 = Trojan,104.248.107.186,2053,"f426d3c9-fb43-43c0-868b-898dfa451a74",transport=ws, path=/, host=likejennie.pages.dev, sni=likejennie.pages.dev, skip-cert-verify=true
-🇨🇦 加拿大 多伦多  209.200.246.148 = VLESS,209.200.246.148,443,"ca52e2b6-fb9f-4dac-b6dc-49da9923f251",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=www.cloudflare.com
-🇨🇦 加拿大 蒙特利尔  151.101.129.203 = VLESS,151.101.129.203,443,"29af39ed-f8c8-49b8-9a5f-ea24fad97a09",transport=ws, path=/?ed=1024, host=fastopra.com, over-tls=true, sni=video.nordkapp-boats.no
-🇨🇦 加拿大 蒙特利尔  151.101.3.8 = VLESS,151.101.3.8,80,"c009b9eb-1cd9-4df8-92d2-4aafe17ac136",transport=ws, path=/Telegram-ipV2Ray-Telegram-ipV2Ray-Telegram-ipV2Ray-Telegram-ipV2Ray-Telegram-ipV2Ray?ed=2048, host=barkatc2.ir, over-tls=false
-🇨🇦 加拿大 蒙特利尔  151.101.64.155 = VLESS,151.101.64.155,80,"9c488e6e-932c-44cb-b488-0b27f591b034",transport=tcp, over-tls=false
+🇨🇦 加拿大 Beauharnois¹  51.222.12.127 = Shadowsocks,51.222.12.127,445,aes-256-gcm,"zDNVedRFPQexG9v"
+🇨🇦 加拿大 Beauharnois²  51.222.12.127 = Shadowsocks,51.222.12.127,445,aes-256-gcm,"zDNVedRFPQexG9v"
+🇨🇦 加拿大 Beauharnois¹  51.222.155.113 = Shadowsocks,51.222.155.113,5601,aes-256-gcm,"Y6R9pAtvxxzmGC"
+🇨🇦 加拿大 Beauharnois²  51.222.155.113 = Shadowsocks,51.222.155.113,5601,aes-256-gcm,"Y6R9pAtvxxzmGC"
+🇨🇦 加拿大 Beauharnois³  51.222.155.113 = Shadowsocks,51.222.155.113,5601,aes-256-gcm,"Y6R9pAtvxxzmGC"
+🇨🇦 加拿大 蒙特利尔  151.101.1.6 = VLESS,151.101.1.6,80,"Telegram-VPNCUSTOMIZE-",transport=ws, path=/@VPNCUSTOMIZE-----@VPNCUSTOMIZE-----@VPNCUSTOMIZE---@VPNCUSTOMIZE---@VPNCUSTOMIZE---@VPNCUSTOMIZE---@VPNCUSTOMIZE?ed=2560, host=JoinBedeeeeee--VPNCUSTOMIZE.ir., over-tls=false, sni=hajlab.ucdavis.edu
 🇨🇦 加拿大 蒙特利尔  51.222.136.236 = Shadowsocks,51.222.136.236,8882,aes-256-gcm,"kDWvXYZoTBcGkC4"
-🇨🇦 加拿大 蒙特利尔¹  51.222.141.125 = Shadowsocks,51.222.141.125,445,aes-256-gcm,"zDNVedRFPQexG9v"
-🇨🇦 加拿大 蒙特利尔²  51.222.141.125 = Shadowsocks,51.222.141.125,445,aes-256-gcm,"zDNVedRFPQexG9v"
+🇨🇦 加拿大 蒙特利尔  66.70.179.198 = VLESS,66.70.179.198,2053,"54e63e71-e69e-4955-ad51-20b8dcb23587",transport=tcp, over-tls=true, sni=www.google.com, public-key="M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU", short-id=d9706edfd06bbdd1
 🇨🇭 瑞士 苏黎世¹  186.190.215.251 = Shadowsocks,186.190.215.251,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 🇨🇭 瑞士 苏黎世²  186.190.215.251 = Shadowsocks,186.190.215.251,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 🇨🇭 瑞士 苏黎世³  186.190.215.251 = Shadowsocks,186.190.215.251,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-🇨🇭 瑞士 苏黎世⁴  186.190.215.251 = Shadowsocks,186.190.215.251,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 🇨🇭 瑞士 苏黎世¹  23.166.88.127 = Shadowsocks,23.166.88.127,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 🇨🇭 瑞士 苏黎世²  23.166.88.127 = Shadowsocks,23.166.88.127,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 🇨🇭 瑞士 苏黎世³  23.166.88.127 = Shadowsocks,23.166.88.127,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 🇨🇭 瑞士 苏黎世¹  79.127.184.104 = Shadowsocks,79.127.184.104,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 🇨🇭 瑞士 苏黎世²  79.127.184.104 = Shadowsocks,79.127.184.104,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 🇨🇭 瑞士 苏黎世  79.127.184.75 = Shadowsocks,79.127.184.75,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-🇨🇿 捷克 卢日尼采河畔韦塞利  85.137.166.6 = VLESS,85.137.166.6,443,"0bb8b560-b056-4245-8b9d-231a0a78c54b",transport=ws, path=/0bb8b560-b056-4245-8b9d-231a0a78c54b, host=vip.freevpn.cloudns.biz, over-tls=true, sni=vip.freevpn.cloudns.biz
-🇨🇿 捷克 卢日尼采河畔韦塞利  91.199.147.41 = VLESS,91.199.147.41,443,"4d945644-69ab-47e0-98b3-d43a6313135d",transport=ws, path=/vl/SaXqikbSPA3ImtmZKAFin?ed=2560fp=chrome, host=mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV, over-tls=true, sni=mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
-🇨🇿 捷克 布拉格  132.243.237.53 = VLESS,132.243.237.53,443,"0bb8b560-b056-4245-8b9d-231a0a78c54b",transport=ws, path=/0bb8b560-b056-4245-8b9d-231a0a78c54b, host=vip.freevpn.cloudns.biz, over-tls=true, sni=vip.freevpn.cloudns.biz
-🇩🇪 德国 法兰克福  153.52.85.198 = VLESS,153.52.85.198,443,"26843758-24de-4f76-b5d0-624038e353c4",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=15d7fft.nl11.h1clayd.click, public-key="xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4", short-id=c71118d9399fb8c2
-🇩🇪 德国 法兰克福  153.56.231.249 = VLESS,153.56.231.249,443,"f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=3dbd67t.pl11.hopnode.icu, public-key="wwVrEZWBjd1HI6jMSvDa2yjJY73ri56UaPFMRZMw6nc", short-id=9f1abc4b96082001
-🇩🇪 德国 法兰克福  179.254.148.55 = VLESS,179.254.148.55,443,"4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=ger4.nfnpx.online, public-key="LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4", short-id=c47eebaddf019503
-🇩🇪 德国 法兰克福  185.125.50.21 = VLESS,185.125.50.21,2053,"fbe22815-0718-4eae-816f-e91c67d15b54",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=185.125.50.21
-🇩🇪 德国 法兰克福  185.134.203.106 = VLESS,185.134.203.106,443,"11fbe374-35e9-45f7-8402-01a7b6842768",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=1.3.3.7
-🇩🇪 德国 法兰克福  8.211.38.164 = Shadowsocks,8.211.38.164,443,2022-blake3-chacha20-poly1305,"8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
-🇩🇪 德国 法兰克福  92.223.124.29 = VLESS,92.223.124.29,443,"e1034c59-c944-4a60-bdba-8f9cea0324b1",transport=ws, path=/telegram?ed=2048, host=zema-brand.ir, over-tls=true, sni=speedtest-fr5.gcore.com
-🇩🇴 多米尼加共和国 圣多明哥¹  181.36.229.212 = VLESS,181.36.229.212,443,"4859c235-2530-4062-9a0b-ea859cbbf861",transport=ws, path=/?ed=2560, host=1.proxy2.us.ci., over-tls=true, sni=1.proxy2.us.ci.
-🇩🇴 多米尼加共和国 圣多明哥²  181.36.229.212 = VLESS,181.36.229.212,443,"0bb8b560-b056-4245-8b9d-231a0a78c54b",transport=ws, path=/0bb8b560-b056-4245-8b9d-231a0a78c54b, host=vip.freevpn.cloudns.biz, over-tls=true, sni=vip.freevpn.cloudns.biz
-🇪🇪 爱沙尼亚 塔林  193.3.189.14 = VLESS,193.3.189.14,443,"891f0db1-7a8c-40b5-9c47-39f540e12c64",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=ea3933t.fi1.h1clayd.click, public-key="WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY", short-id=8bb8b79f1b956c75
-🇪🇪 爱沙尼亚 塔林  45.12.28.202 = VLESS,45.12.28.202,443,"0bb8b560-b056-4245-8b9d-231a0a78c54b",transport=ws, path=/0bb8b560-b056-4245-8b9d-231a0a78c54b, host=vip.freevpn.cloudns.biz, over-tls=true, sni=vip.freevpn.cloudns.biz
-🇪🇪 爱沙尼亚 约赫维  5.101.118.146 = VLESS,5.101.118.146,443,"0bb8b560-b056-4245-8b9d-231a0a78c54b",transport=ws, path=/0bb8b560-b056-4245-8b9d-231a0a78c54b, host=vip.freevpn.cloudns.biz, over-tls=true, sni=vip.freevpn.cloudns.biz
+🇨🇭 瑞士 阿劳  194.147.173.117 = VLESS,194.147.173.117,443,"fda89998-7e9a-4494-857a-cd0d00661b58",transport=ws, path=/cdn-cgi/ws, host=uk1.connectsuite.org, over-tls=true, sni=uk1.connectsuite.org
+🇩🇪 德国 兰河畔林堡  212.17.225.65 = VLESS,212.17.225.65,443,"4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=ger10.starmy.store, public-key="KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw", short-id=7a0120ca0e48b68d
+🇩🇪 德国 埃施博恩  48.102.229.114 = Hysteria2,48.102.229.114,443,"7ltdv0p-ThUzWHLNKwejOnmWRVfgq7gswzL34GP_7n8", sni=der.substituteme.space
+🇩🇪 德国 法兰克福  107.151.141.97 = Shadowsocks,107.151.141.97,443,2022-blake3-chacha20-poly1305,"hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o="
+🇩🇪 德国 法兰克福  179.61.138.145 = Hysteria2,179.61.138.145,36264,"Telegram-vpnjey", sni=de2.jey.cc.cd, skip-cert-verify=true, salamander-password=Telegram@vpnjey
+🇩🇪 德国 法兰克福  185.134.203.106 = VLESS,185.134.203.106,443,"11fbe374-35e9-45f7-8402-01a7b6842768",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=1.3.3.7, public-key="fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI", short-id=db04ce8bdb8900f1
+🇩🇪 德国 法兰克福  191.217.215.228 = VLESS,191.217.215.228,2096,"fbe22815-0718-4eae-816f-e91c67d15b54",transport=ws, path=/cdn/v3/live, host=st3b6e5.rumedia-cdn.com, over-tls=true, sni=st3b6e5.rumedia-cdn.com
+🇩🇪 德国 法兰克福  57.129.113.16 = Shadowsocks,57.129.113.16,8388,chacha20-ietf-poly1305,"NcAXc0UZI6yQJE1p8QmOv8"
+🇩🇪 德国 纽伦堡  5.75.150.23 = VMess,5.75.150.23,443,auto,"6b7cbc41-fb80-41a8-8eb6-b5bdb0e86147",transport=tcp, alterId=0, over-tls=false
+🇩🇰 丹麦 哥本哈根  144.31.242.217 = VLESS,144.31.242.217,3443,"6b9e1acd-643a-446a-be0b-a59f85d8e9dc",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=dan.appict.vip, public-key="4fD2bZLgwAjMkggeLpddM3wdlCfx3eLJghtthLOr8Vg", short-id=419f18419de495ed
+🇩🇴 多米尼加共和国 圣多明哥  181.36.229.212 = VLESS,181.36.229.212,443,"4859c235-2530-4062-9a0b-ea859cbbf861",transport=ws, path=/?ed=2560, host=1.proxy2.us.ci., over-tls=true, sni=1.proxy2.us.ci.
 🇪🇸 西班牙 巴塞罗那¹  108.181.121.170 = Shadowsocks,108.181.121.170,443,chacha20-ietf-poly1305,"qItG8SueYQcP"
 🇪🇸 西班牙 巴塞罗那²  108.181.121.170 = Shadowsocks,108.181.121.170,443,chacha20-ietf-poly1305,"qItG8SueYQcP"
 🇪🇸 西班牙 马德里  145.249.109.248 = VLESS,145.249.109.248,443,"85efb161-05b3-4329-a061-4a9acf11cd0c",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=mcsp.67resserv67.info, public-key="gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4", short-id=29455a3a790acbd0
@@ -72,186 +61,176 @@
 🇪🇸 西班牙 马德里⁶  5.188.181.201 = Shadowsocks,5.188.181.201,9031,aes-256-cfb,"BwcAUZk8hUFAkDGN"
 🇪🇸 西班牙 马德里¹  5.188.181.201 = Shadowsocks,5.188.181.201,9037,aes-256-cfb,"TN2YqghxeFDKZfLU"
 🇪🇸 西班牙 马德里⁵  5.188.181.201 = Shadowsocks,5.188.181.201,9042,aes-256-cfb,"S7KwUu7yBy58S3Ga"
-🇫🇮 芬兰 赫尔辛基  109.107.171.204 = VLESS,109.107.171.204,443,"0bb8b560-b056-4245-8b9d-231a0a78c54b",transport=ws, path=/0bb8b560-b056-4245-8b9d-231a0a78c54b, host=vip.freevpn.cloudns.biz, over-tls=true, sni=vip.freevpn.cloudns.biz
-🇫🇮 芬兰 赫尔辛基  164.5.225.105 = VLESS,164.5.225.105,443,"3f726ef3-1385-4715-9ca8-f3513c687240",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=03e488t.es10.nodegate.club, public-key="F-QRCTOgAul242ISSobCpwO8G6JGN0qeIdJdv60HIRo", short-id=bd35558b17a4930b
-🇫🇮 芬兰 赫尔辛基  164.5.225.119 = VLESS,164.5.225.119,443,"fa68695f-0b9a-444b-9c7a-654cdc44203d",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=16b245t.us15.safetunn.shop, public-key="LCOMFxjgoOz3L7FfYyCllOAGFiF1r_I8D_h3DI8LOHc", short-id=3cf39a81d92c6ad4
-🇫🇮 芬兰 赫尔辛基  164.5.225.125 = VLESS,164.5.225.125,443,"1921f41b-3860-4a73-93c1-2d89e7b44b0b",transport=tcp, over-tls=true, sni=55661dt.nl9.hopnode.icu, public-key="9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY", short-id=e1fe01eaac657173
-🇫🇮 芬兰 赫尔辛基  213.176.92.148 = Shadowsocks,213.176.92.148,40647,aes-256-gcm,"DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
+🇫🇮 芬兰 赫尔辛基¹  164.5.225.125 = VLESS,164.5.225.125,443,"1921f41b-3860-4a73-93c1-2d89e7b44b0b",transport=tcp, over-tls=true, sni=55661dt.nl9.hopnode.icu
+🇫🇮 芬兰 赫尔辛基²  164.5.225.125 = VLESS,164.5.225.125,443,"1921f41b-3860-4a73-93c1-2d89e7b44b0b",transport=tcp, over-tls=true, sni=55661dt.nl9.hopnode.icu, public-key="9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY", short-id=e1fe01eaac657173
+🇫🇮 芬兰 赫尔辛基  177.202.65.183 = Hysteria2,177.202.65.183,443,"96c05d38-f509-4968-8970-4a11918983ec", sni=fi.alderfield.apruxdomain.xyz, skip-cert-verify=true
+🇫🇮 芬兰 赫尔辛基¹  213.176.92.148 = Shadowsocks,213.176.92.148,40647,aes-256-gcm,"DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
+🇫🇮 芬兰 赫尔辛基²  213.176.92.148 = Shadowsocks,213.176.92.148,40647,aes-256-gcm,"DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
+🇫🇮 芬兰 赫尔辛基  31.76.80.69 = Hysteria2,31.76.80.69,443,"6aab8efdf13945829ae3699c342be406", sni=fiproxy1.lockdwn.com, skip-cert-verify=false, salamander-password=uw9b2qq5rx
 🇫🇮 芬兰 赫尔辛基  45.14.201.96 = VLESS,45.14.201.96,443,"f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=c3b9d8t.fi7.nodegate.club, public-key="mn-bcb_mvTwVbf7snPclXh89wue3YqXu0aqmSs1yjRE", short-id=470f6bb244a06faa
-🇫🇮 芬兰 赫尔辛基  82.117.84.74 = VLESS,82.117.84.74,443,"0bb8b560-b056-4245-8b9d-231a0a78c54b",transport=ws, path=/0bb8b560-b056-4245-8b9d-231a0a78c54b, host=vip.freevpn.cloudns.biz, over-tls=true, sni=vip.freevpn.cloudns.biz
-🇫🇷 法国 Lauterbourg  84.247.132.145 = VLESS,84.247.132.145,443,"0bb8b560-b056-4245-8b9d-231a0a78c54b",transport=ws, path=/0bb8b560-b056-4245-8b9d-231a0a78c54b, host=vip.freevpn.cloudns.biz, over-tls=true, sni=vip.freevpn.cloudns.biz
-🇫🇷 法国 巴黎  167.17.64.27 = Shadowsocks,167.17.64.27,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+🇫🇮 芬兰 赫尔辛基  45.144.234.157 = VLESS,45.144.234.157,14430,"59b0d30e-9b29-4fda-a35c-b2901ec32db7",transport=ws, path=/vless, host=45.144.234.157, over-tls=false
+🇫🇮 芬兰 赫尔辛基  5.222.50.86 = Trojan,5.222.50.86,443,"ibfM46RKgkn6AzpmqWlosaD1-s8z2qY1fRiavfD16Zs",transport=ws, path=/connect/c793b4d749868ce5ebc23da06570f20e, alpn="http/1.1", sni=5.222.50.86
+🇫🇷 法国 Lauterbourg  84.247.129.205 = VLESS,84.247.129.205,4433,"00000000-0000-4000-8000-000000000000",transport=ws, path=/, host=sub.mot.ip-ddns.com, over-tls=true, sni=sub.mot.ip-ddns.com
+🇫🇷 法国 巴黎¹  167.17.64.22 = Shadowsocks,167.17.64.22,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+🇫🇷 法国 巴黎²  167.17.64.22 = Shadowsocks,167.17.64.22,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 🇫🇷 法国 巴黎  172.99.189.142 = Shadowsocks,172.99.189.142,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-🇫🇷 法国 巴黎¹  196.242.3.9 = VLESS,196.242.3.9,443,"e3a5bf36-5607-4fc7-bd56-a11d335e204b",transport=tcp, over-tls=true, sni=c12d96t.es7.h1clayd.click, public-key="9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w", short-id=81aa48dc17a132ee
-🇫🇷 法国 巴黎²  196.242.3.9 = VLESS,196.242.3.9,443,"e3a5bf36-5607-4fc7-bd56-a11d335e204b",transport=tcp, over-tls=true, sni=c12d96t.es7.h1clayd.click, public-key="9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w", short-id=81aa48dc17a132ee
-🇫🇷 法国 巴黎  31.56.176.194 = VLESS,31.56.176.194,443,"0bb8b560-b056-4245-8b9d-231a0a78c54b",transport=ws, path=/0bb8b560-b056-4245-8b9d-231a0a78c54b, host=vip.freevpn.cloudns.biz, over-tls=true, sni=vip.freevpn.cloudns.biz
-🇫🇷 法国 巴黎  52.47.136.80 = Shadowsocks,52.47.136.80,443,2022-blake3-chacha20-poly1305,"+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
-🇫🇷 法国 巴黎  62.210.91.2 = VLESS,62.210.91.2,23576,"48ff2b70-e180-582f-8866-d9a2edeed5f5",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=fuck.rkn, public-key="1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s", short-id=01
-🇫🇷 法国 巴黎  89.208.97.72 = VLESS,89.208.97.72,443,"0bb8b560-b056-4245-8b9d-231a0a78c54b",transport=ws, path=/0bb8b560-b056-4245-8b9d-231a0a78c54b, host=vip.freevpn.cloudns.biz, over-tls=true, sni=vip.freevpn.cloudns.biz
-🇫🇷 法国 格拉沃利讷  152.228.162.19 = VLESS,152.228.162.19,80,"25f86cb1-2140-4085-abcb-c3a0ea7a4be0",transport=ws, path=/vless/, over-tls=false
-🇬🇧 英国 伦敦  178.107.54.36 = VLESS,178.107.54.36,443,"bb91dcce-035d-4759-b2d5-bd5bd63a283c",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=api.guidalence.org, public-key="oL6Lhe9gy1kVs8l62niPjY68Fhn2K5fL-hF3v5FdIEQ", short-id=be15ef12ff45
-🇬🇧 英国 伦敦  82.39.171.12 = VLESS,82.39.171.12,443,"d65cc14c-f53f-4fe2-b262-97856601319c",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=yahoo.com
+🇫🇷 法国 巴黎  196.242.3.9 = VLESS,196.242.3.9,443,"e3a5bf36-5607-4fc7-bd56-a11d335e204b",transport=tcp, over-tls=true, sni=c12d96t.es7.h1clayd.click, public-key="9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w", short-id=81aa48dc17a132ee
+🇫🇷 法国 巴黎  199.232.169.135 = VLESS,199.232.169.135,443,"f408696c-cdbe-49a1-90e9-ab602003315c",transport=ws, path=/MinoVpnCh?ed=2048, host=googleb.net, over-tls=true, sni=speedtest.net
+🇫🇷 法国 巴黎  23.162.152.22 = Shadowsocks,23.162.152.22,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+🇫🇷 法国 巴黎  23.162.152.245 = Shadowsocks,23.162.152.245,443,chacha20-ietf-poly1305,"ySGkGhr2sKHV"
+🇫🇷 法国 巴黎¹  38.109.228.110 = Shadowsocks,38.109.228.110,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+🇫🇷 法国 巴黎²  38.109.228.110 = Shadowsocks,38.109.228.110,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+🇬🇧 英国 Bexley  57.129.131.200 = VLESS,57.129.131.200,4443,"d300b913-0df9-47f9-a3eb-fec6bb879872",transport=tcp, over-tls=false
+🇬🇧 英国 Rothwell  185.155.235.58 = VLESS,185.155.235.58,443,"5e90a83d-4082-42c1-abcf-bd5f06dee084",transport=ws, path=/5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048fp=chrome, host=8t.de5.net, over-tls=true, sni=8t.de5.net
+🇬🇧 英国 伦敦  198.244.201.129 = Shadowsocks,198.244.201.129,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+🇬🇧 英国 伦敦  82.110.60.9 = Shadowsocks,82.110.60.9,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 🇬🇧 英国 伦敦  89.125.151.127 = Shadowsocks,89.125.151.127,443,chacha20-ietf-poly1305,"2RXtncRmxOCPnNJvr9E2Ko"
 🇬🇧 英国 伦敦金融城  94.156.250.148 = Shadowsocks,94.156.250.148,7001,aes-256-gcm,"RexnBgU7EV5ADxG"
-🇬🇧 英国 倫敦  104.164.82.74 = VLESS,104.164.82.74,443,"b9bfa54d-bc44-4592-a6d6-89a9665d286f",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=mother-earth.fyi, public-key="SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
-🇬🇧 英国 倫敦  18.170.58.232 = Shadowsocks,18.170.58.232,443,2022-blake3-chacha20-poly1305,"Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
-🇬🇧 英国 倫敦  3.10.170.135 = Shadowsocks,3.10.170.135,443,2022-blake3-chacha20-poly1305,"Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
-🇬🇧 英国 倫敦金融城  136.176.68.34 = VLESS,136.176.68.34,443,"dbf3f074-3b18-43f3-b82a-debd8c879c69",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=www.apple.com
+🇬🇧 英国 倫敦金融城  136.176.68.34 = VLESS,136.176.68.34,443,"dbf3f074-3b18-43f3-b82a-debd8c879c69",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=www.apple.com, public-key="Jcm0TjP_kw-KmJoiG5EGyY5sQ9RGeqlX9Ajd3ZCnSAo", short-id=a6040129ad7f4b74
 🇬🇧 英国 倫敦金融城  142.202.51.22 = Shadowsocks,142.202.51.22,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-🇭🇰 香港 下葵涌  216.236.51.62 = VLESS,216.236.51.62,1891,"b789f9f2-4c24-49f5-8c8d-d023b8777f3f",transport=ws, path=/, host=senflarelink-node-ze0qm5.pages.dev, over-tls=true, sni=senflarelink-node-ze0qm5.pages.dev, skip-cert-verify=true
+🇬🇧 英国 倫敦金融城  38.114.120.221 = Shadowsocks,38.114.120.221,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+🇬🇧 英国 曼彻斯特  151.101.56.9 = VLESS,151.101.56.9,80,"d8b3f1c4-94c7-423e-a03a-bfa7f6af0ea1",transport=ws, path=/ws, host=freekabotar.global.ssl.fastly.net, over-tls=false
+🇬🇷 希腊 塞萨洛尼基  85.90.197.91 = VLESS,85.90.197.91,443,"dabb9a19-03ab-4cdf-8963-d3c45eb0f80d",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=gr.freeinternat.com, public-key="bZpzmeWiEJyJQy0W2hHc34Nr6BuFXj1UDd80Cbwh1Fk", short-id=ff776ff77be48b88
+🇭🇰 香港 下葵涌¹  216.236.51.62 = VLESS,216.236.51.62,1891,"b789f9f2-4c24-49f5-8c8d-d023b8777f3f",transport=ws, path=/, host=senflarelink-node-ze0qm5.pages.dev, over-tls=true, sni=senflarelink-node-ze0qm5.pages.dev, skip-cert-verify=true
+🇭🇰 香港 下葵涌²  216.236.51.62 = VLESS,216.236.51.62,1891,"b789f9f2-4c24-49f5-8c8d-d023b8777f3f",transport=ws, path=/flow=, host=senflarelink-node-ze0qm5.pages.dev, over-tls=true, sni=senflarelink-node-ze0qm5.pages.dev
+🇭🇰 香港 香港  103.219.194.151 = VLESS,103.219.194.151,443,"5e90a83d-4082-42c1-abcf-bd5f06dee084",transport=ws, path=/5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048fp=chrome, host=8t.de5.net, over-tls=true, sni=8t.de5.net
+🇭🇰 香港 香港  151.242.125.102 = VLESS,151.242.125.102,443,"9e6de9ae-8c01-403b-a4eb-0ce846d3734c",transport=ws, path=/9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048fp=chrome, host=6t.us.ci, over-tls=true, sni=6t.us.ci
+🇭🇰 香港 香港  185.132.125.163 = VLESS,185.132.125.163,443,"9e6de9ae-8c01-403b-a4eb-0ce846d3734c",transport=ws, path=/9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048fp=chrome, host=6t.us.ci, over-tls=true, sni=6t.us.ci
 🇭🇰 香港 香港  2.26.204.46 = socks5,2.26.204.46,31003,c29ja3M6cExCZ1oybU9XRG9wdlRJNkNVV3U1WmtJ,""
 🇭🇰 香港 香港  20.187.85.198 = Trojan,20.187.85.198,443,"b26e31e5-eac1-45b0-9069-83830bd69521",transport=tcp, sni=hkt.iamnotagoodman.com
-🇭🇰 香港 香港¹  47.86.90.31 = VMess,47.86.90.31,443,auto,"234a8041-2b4d-44a3-a8d8-523cbfd58dc4",transport=ws, alterId=0, path=/ws-vmess, host=bywxdhirqkjj8xaz.v.3dns.vip, over-tls=true, sni=bywxdhirqkjj8xaz.v.3dns.vip, skip-cert-verify=true
+🇭🇰 香港 香港  68.64.182.205 = VLESS,68.64.182.205,443,"9e6de9ae-8c01-403b-a4eb-0ce846d3734c",transport=ws, path=/9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048fp=chrome, host=6t.us.ci, over-tls=true, sni=6t.us.ci
 🇮🇩 印度尼西亚 Kelanabian  203.84.138.59 = socks5,203.84.138.59,62000,OXRjakxwMlc6UlJXdFg2WFA=,""
 🇮🇩 印度尼西亚 雅加达  202.155.99.212 = socks5,202.155.99.212,62000,Z2ViSFRMRjY6QVBKN1JtWTk=,""
 🇮🇩 印度尼西亚 雅加达  202.155.99.222 = socks5,202.155.99.222,62000,Z2ViSFRMRjY6QVBKN1JtWTk=,""
 🇮🇩 印度尼西亚 雅加达  202.155.99.32 = socks5,202.155.99.32,62000,Z2ViSFRMRjY6QVBKN1JtWTk=,""
-🇮🇪 爱尔兰 都柏林  54.75.77.67 = Shadowsocks,54.75.77.67,443,2022-blake3-chacha20-poly1305,"0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
+🇮🇪 爱尔兰 都柏林  52.236.66.41 = Shadowsocks,52.236.66.41,443,chacha20-ietf-poly1305,"6bfIEo8ZyJycDRxH"
 🇮🇳 印度 孟买¹  13.140.56.100 = VLESS,13.140.56.100,14430,"68512eac-cd53-4de3-8d1e-08f6e04af1a9",transport=ws, path=/vless, host=13.140.56.100, over-tls=false
 🇮🇳 印度 孟买²  13.140.56.100 = VLESS,13.140.56.100,14430,"68512eac-cd53-4de3-8d1e-08f6e04af1a9",transport=ws, path=/vless, host=13.140.56.100, over-tls=false
-🇮🇳 印度 浦那  40.80.94.58 = VLESS,40.80.94.58,443,"781d1198-acd2-4aa9-a823-6452b469a330",transport=ws, path=/vless, over-tls=true, sni=wallweb-f078.shipzo.tech
-🇮🇳 印度 海得拉巴  152.67.190.105 = VLESS,152.67.190.105,443,"0bb8b560-b056-4245-8b9d-231a0a78c54b",transport=ws, path=/0bb8b560-b056-4245-8b9d-231a0a78c54b, host=vip.freevpn.cloudns.biz, over-tls=true, sni=vip.freevpn.cloudns.biz
-🇮🇸 冰岛 雷克亚维克  195.246.230.132 = VLESS,195.246.230.132,443,"0bb8b560-b056-4245-8b9d-231a0a78c54b",transport=ws, path=/0bb8b560-b056-4245-8b9d-231a0a78c54b, host=vip.freevpn.cloudns.biz, over-tls=true, sni=vip.freevpn.cloudns.biz
 🇮🇹 意大利 米兰  185.164.175.81 = Shadowsocks,185.164.175.81,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-🇮🇹 意大利 米兰¹  202.50.253.18 = Shadowsocks,202.50.253.18,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-🇮🇹 意大利 米兰²  202.50.253.18 = Shadowsocks,202.50.253.18,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+🇮🇹 意大利 米兰¹  202.50.253.27 = Shadowsocks,202.50.253.27,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+🇮🇹 意大利 米兰²  202.50.253.27 = Shadowsocks,202.50.253.27,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 🇮🇹 意大利 米兰¹  202.50.253.45 = Shadowsocks,202.50.253.45,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 🇮🇹 意大利 米兰²  202.50.253.45 = Shadowsocks,202.50.253.45,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-🇮🇹 意大利 米兰  202.50.253.72 = Shadowsocks,202.50.253.72,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-🇮🇹 意大利 米兰¹  202.50.253.81 = Shadowsocks,202.50.253.81,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-🇮🇹 意大利 米兰²  202.50.253.81 = Shadowsocks,202.50.253.81,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-🇮🇹 意大利 米兰  202.50.253.90 = Shadowsocks,202.50.253.90,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+🇮🇹 意大利 米兰  202.50.253.54 = Shadowsocks,202.50.253.54,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+🇮🇹 意大利 米兰  202.50.253.63 = Shadowsocks,202.50.253.63,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+🇮🇹 意大利 米兰  202.50.253.81 = Shadowsocks,202.50.253.81,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 🇮🇹 意大利 米兰  202.50.253.99 = Shadowsocks,202.50.253.99,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-🇯🇵 日本 Chiyoda City  116.206.92.180 = VMess,116.206.92.180,443,auto,"a7e26545-0fb8-4d50-94bc-3740d57a33e8",transport=tcp, alterId=0, over-tls=false
-🇯🇵 日本 Chiyoda City  116.206.93.33 = VLESS,116.206.93.33,443,"6860a77e-bade-46f9-a014-07a9d5403e1f",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=www.apple.com, public-key="QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI", short-id=9b395e284c122848
-🇯🇵 日本 东京  139.162.91.247 = VLESS,139.162.91.247,443,"8cfdacf8-e781-42f0-9872-8d1d22469de5",transport=ws, path=/wsflow=, host=itunes.apple.com, over-tls=true, sni=itunes.apple.com
-🇯🇵 日本 东京  168.138.205.100 = Shadowsocks,168.138.205.100,53758,aes-128-gcm,"Bwlqh7GcFB"
-🇯🇵 日本 东京  38.175.200.121 = VLESS,38.175.200.121,443,"0bb8b560-b056-4245-8b9d-231a0a78c54b",transport=ws, path=/0bb8b560-b056-4245-8b9d-231a0a78c54b?ed=2048, host=vip.freevpn.cloudns.biz, over-tls=true, sni=vip.freevpn.cloudns.biz
+🇮🇹 意大利 米兰  82.118.16.189 = VLESS,82.118.16.189,443,"29f178f7-f96f-46ba-8fc0-bbcd690ba788",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=www.cloudflare.com
+🇯🇵 日本 Chiyoda City  116.206.92.180 = VMess,116.206.92.180,443,auto,"a7e26545-0fb8-4d50-94bc-3740d57a33e8",transport=tcp, alterId=0, over-tls=false, skip-cert-verify=false
+🇯🇵 日本 东京  101.36.104.46 = socks5,101.36.104.46,10808,Og==,""
+🇯🇵 日本 东京  139.162.91.182 = VLESS,139.162.91.182,443,"b4ec7f6b-b41e-4018-9f76-19204e138db9",transport=ws, path=/ws, host=itunes.apple.com, over-tls=true, sni=itunes.apple.com, public-key="k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU", short-id=db1a5f5e
+🇯🇵 日本 东京  23.175.24.62 = VLESS,23.175.24.62,443,"f0c9d84f-f740-4652-9ebb-d9dcca00c69f",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=www.apple.com
 🇯🇵 日本 东京  47.245.40.193 = Shadowsocks,47.245.40.193,5555,aes-256-gcm,"123456"
 🇯🇵 日本 东京  84.247.155.196 = Shadowsocks,84.247.155.196,443,aes-256-gcm,"3eOFeNssde7PYYMv"
-🇯🇵 日本 東京都  54.64.190.109 = VLESS,54.64.190.109,443,"0bb8b560-b056-4245-8b9d-231a0a78c54b",transport=ws, path=/0bb8b560-b056-4245-8b9d-231a0a78c54b, host=vip.freevpn.cloudns.biz, over-tls=true, sni=vip.freevpn.cloudns.biz
+🇯🇵 日本 東京都  103.201.130.31 = VLESS,103.201.130.31,443,"5e90a83d-4082-42c1-abcf-bd5f06dee084",transport=ws, path=/5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048fp=chrome, host=8t.de5.net, over-tls=true, sni=8t.de5.net
+🇯🇵 日本 東京都  52.197.247.0 = VLESS,52.197.247.0,443,"b789f9f2-4c24-49f5-8c8d-d023b8777f3f",transport=ws, path=/flow=, host=senflarelink-node-4ov84o.pages.dev, over-tls=true, sni=senflarelink-node-4ov84o.pages.dev
 🇯🇵 日本 筑波市  103.248.150.238 = socks5,103.248.150.238,42000,dEI0dk43cVA6SjVyTTJ4TDk=,""
 🇯🇵 日本 筑波市  103.248.150.50 = socks5,103.248.150.50,42000,cGFaRk4zSkE6RUdKRHk1S2c=,""
-🇰🇷 韩国 Changnyeong  211.219.251.27 = VLESS,211.219.251.27,18245,"b789f9f2-4c24-49f5-8c8d-d023b8777f3f",transport=ws, path=/, host=senflarelink-node-l0zzug.pages.dev, over-tls=true, sni=senflarelink-node-l0zzug.pages.dev, skip-cert-verify=true
-🇰🇷 韩国 Gwacheon-si  203.236.144.48 = Shadowsocks,203.236.144.48,8388,aes-256-gcm,"NekoClaudeKorean2026!"
+🇰🇷 韩国 Changnyeong  211.219.251.27 = VLESS,211.219.251.27,18245,"b789f9f2-4c24-49f5-8c8d-d023b8777f3f",transport=ws, path=/flow=, host=senflarelink-node-l0zzug.pages.dev, over-tls=true, sni=senflarelink-node-l0zzug.pages.dev
 🇰🇷 韩国 Gwangjin-gu  115.161.136.145 = Shadowsocks,115.161.136.145,10099,chacha20-ietf-poly1305,"12242"
-🇰🇷 韩国 Incheon²  3.35.133.118 = Hysteria2,3.35.133.118,443,"7e68e32f-8015-4f37-9082-70e8b0b58043", sni=www.bing.com, skip-cert-verify=true
-🇰🇷 韩国 Incheon¹  3.35.133.118 = VLESS,3.35.133.118,443,"7e68e32f-8015-4f37-9082-70e8b0b58043",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=jupyter.humax-parcs.com
-🇰🇷 韩国 光明市¹  211.233.33.228 = Shadowsocks,211.233.33.228,8388,aes-256-gcm,"qpowi_vip_tunnel_2026_secure"
-🇰🇷 韩国 光明市²  211.233.33.228 = Shadowsocks,211.233.33.228,8388,aes-256-gcm,"qpowi_vip_tunnel_2026_secure"
+🇰🇷 韩国 Incheon  54.180.133.10 = VLESS,54.180.133.10,443,"7e68e32f-8015-4f37-9082-70e8b0b58043",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=api-as.apivenue.com, public-key="DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE", short-id=e04a526b0b09c765
+🇰🇷 韩国 光明市  211.233.33.228 = Shadowsocks,211.233.33.228,8388,aes-256-gcm,"qpowi_vip_tunnel_2026_secure"
+🇰🇷 韩国 春川市  140.245.65.122 = VLESS,140.245.65.122,443,"5e90a83d-4082-42c1-abcf-bd5f06dee084",transport=ws, path=/5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048fp=chrome, host=8t.de5.net, over-tls=true, sni=8t.de5.net
 🇰🇷 韩国 春川市  152.69.226.63 = VLESS,152.69.226.63,25555,"27c5483f-17f4-48ae-9a04-def53d88440d",transport=ws, path=/, over-tls=false
-🇰🇷 韩国 首尔特别市  107.149.126.40 = VLESS,107.149.126.40,443,"2ff1811e-b948-43c4-8f43-2f0f004ced75",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=www.17173.com, public-key="e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU", short-id=bd4d01addd9e9d51
-🇰🇷 韩国 首尔特别市  47.80.19.173 = VLESS,47.80.19.173,2053,"319d5ffb-57e8-4bbd-ac0c-5d55d0c253de",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=gateway.icloud.com, public-key="DfFU5OG93GxB1x25Dl2BTkxKsBTFF4Su4PXYPbYvmms", short-id=3c4041d3
-🇰🇿 哈萨克斯坦 阿拉木图²  38.107.234.57 = VMess,38.107.234.57,80,auto,"567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",transport=ws, alterId=64, path=/vmess/, host=3h-kazakhstan1.09vpn.com, over-tls=false, sni=3h-kazakhstan1.09vpn.com
-🇰🇿 哈萨克斯坦 阿拉木图³  38.107.234.57 = VMess,38.107.234.57,80,auto,"567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",transport=ws, alterId=0, path=/vmess/, host=38.107.234.57, over-tls=false, sni=38.107.234.57
-🇰🇿 哈萨克斯坦 阿拉木图¹  38.107.234.57 = VLESS,38.107.234.57,8443,"2424febb-43cb-488d-bdd1-401e923c8e48",transport=ws, path=/vless/, over-tls=true, sni=3h-kazakhstan1.09vpn.com
+🇰🇷 韩国 水原市  121.169.46.116 = socks5,121.169.46.116,1090,VDJjbE0wUWxNMFE2Og==,""
+🇰🇷 韩国 首尔特别市  141.164.34.193 = VLESS,141.164.34.193,443,"9e6de9ae-8c01-403b-a4eb-0ce846d3734c",transport=ws, path=/9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048fp=chrome, host=6t.us.ci, over-tls=true, sni=6t.us.ci
+🇰🇷 韩国 首尔特别市  152.70.237.30 = VLESS,152.70.237.30,8443,"9e6de9ae-8c01-403b-a4eb-0ce846d3734c",transport=ws, path=/9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048fp=chrome, host=6t.us.ci, over-tls=true, sni=6t.us.ci
+🇰🇷 韩国 首尔特别市  64.176.230.50 = VLESS,64.176.230.50,443,"5e90a83d-4082-42c1-abcf-bd5f06dee084",transport=ws, path=/5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048fp=chrome, host=8t.de5.net, over-tls=true, sni=8t.de5.net
 🇰🇿 哈萨克斯坦 阿斯塔纳  196.198.111.212 = VLESS,196.198.111.212,8443,"adef9c8a-7d40-45c6-86a5-83aa26990e25",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=6b128932-v4.cervantes.org.uk
-🇱🇹 立陶宛 维尔纽斯  195.238.126.20 = Shadowsocks,195.238.126.20,9001,aes-256-cfb,"UkXRsXvR6buDMG2Y"
 🇱🇹 立陶宛 维尔纽斯  195.238.126.84 = Shadowsocks,195.238.126.84,9039,aes-256-cfb,"qYEN5HX4JKeVCdEC"
 🇱🇻 拉脱维亚 Riga  195.135.252.28 = VLESS,195.135.252.28,443,"099dbf2d-a8e0-406e-a85f-eba0ac9a68aa",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=yahoo.com, public-key="hGGVm0PiHJwNL34pBG6NLtbFGYVdcWhDu5zHYDoct08", short-id=4360e536
 🇱🇻 拉脱维亚 里加  109.248.148.141 = Shadowsocks,109.248.148.141,11471,aes-128-gcm,"EE2VWeKohIwTx6HGOo1X2p1jjNAUfRWS"
-🇱🇻 拉脱维亚 里加  185.230.136.79 = VLESS,185.230.136.79,49895,"b2770e22-06dd-49e0-bc94-b993de8673cf",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=nvplm.stg.nvidia.com, public-key="WX0WiGMYtywkcpLtgkgVssLvIfSUnCm6ZMwBuX8D8VI", short-id=3b
-🇱🇻 拉脱维亚 里加  31.56.117.64 = VLESS,31.56.117.64,443,"0bb8b560-b056-4245-8b9d-231a0a78c54b",transport=ws, path=/0bb8b560-b056-4245-8b9d-231a0a78c54b, host=vip.freevpn.cloudns.biz, over-tls=true, sni=vip.freevpn.cloudns.biz
-🇱🇻 拉脱维亚 里加  31.56.227.187 = VLESS,31.56.227.187,443,"0bb8b560-b056-4245-8b9d-231a0a78c54b",transport=ws, path=/0bb8b560-b056-4245-8b9d-231a0a78c54b, host=vip.freevpn.cloudns.biz, over-tls=true, sni=vip.freevpn.cloudns.biz
+🇱🇻 拉脱维亚 里加  185.135.86.175 = Shadowsocks,185.135.86.175,9036,aes-256-cfb,"hbtvgUz5uNYyB3Rf"
 🇱🇻 拉脱维亚 里加¹  94.183.234.245 = VLESS,94.183.234.245,443,"5de0c218-0138-45d8-94d2-c2c3f37a1a6d",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=www.bing.com, public-key="tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc", short-id=7f1e29593aa94ad1
 🇱🇻 拉脱维亚 里加²  94.183.234.245 = VLESS,94.183.234.245,443,"5de0c218-0138-45d8-94d2-c2c3f37a1a6d",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=www.bing.com
-🇱🇻 拉脱维亚 里加  94.183.234.29 = VLESS,94.183.234.29,443,"0bb8b560-b056-4245-8b9d-231a0a78c54b",transport=ws, path=/0bb8b560-b056-4245-8b9d-231a0a78c54b, host=vip.freevpn.cloudns.biz, over-tls=true, sni=vip.freevpn.cloudns.biz
-🇲🇩 摩尔多瓦 基希讷乌  5.181.156.158 = VLESS,5.181.156.158,443,"2ff4039e-7c80-4cbf-97ac-2a1da573199a",transport=ws, path=/fp=chrome, host=proxytunnel-3uq.pages.dev, over-tls=true, sni=proxytunnel-3uq.pages.dev
 🇲🇴 澳门 卓家村  45.64.22.41 = Trojan,45.64.22.41,443,"f2117e99-9b6e-47fd-b0a9-634a0b15b998",transport=tcp, sni=jgw2.gaox.ml
+🇲🇽 墨西哥 克雷塔罗  216.238.78.167 = VLESS,216.238.78.167,443,"5d7b401c-78fa-4254-872e-6d42bf7e75ec",transport=ws, path=/picture/lessons, host=v1n3.11676767.xyz, over-tls=true, sni=v1n3.11676767.xyz
 🇲🇽 墨西哥 墨西哥城  144.225.47.106 = socks5,144.225.47.106,42000,REp5MVQwZHQ6c1puRDhHVHo=,""
 🇲🇽 墨西哥 墨西哥城  144.225.47.158 = socks5,144.225.47.158,42000,REp5MVQwZHQ6c1puRDhHVHo=,""
 🇲🇽 墨西哥 墨西哥城  144.225.47.161 = socks5,144.225.47.161,42000,VGVrMng2YXY6REp5MVQwZHQ=,""
 🇲🇽 墨西哥 墨西哥城  144.225.47.68 = socks5,144.225.47.68,42000,REp5MVQwZHQ6c1puRDhHVHo=,""
 🇲🇽 墨西哥 墨西哥城  144.225.47.8 = socks5,144.225.47.8,42000,VGVrMng2YXY6REp5MVQwZHQ=,""
-🇲🇽 墨西哥 墨西哥城¹  72.57.228.30 = socks5,72.57.228.30,62000,UBXich0K,"VvUAFi2E"
-🇲🇽 墨西哥 墨西哥城²  72.57.228.30 = socks5,72.57.228.30,62000,VUJYaWNoMEs6VnZVQUZpMkU=,""
-🇲🇽 墨西哥 墨西哥城¹  72.57.228.87 = socks5,72.57.228.87,62000,UBXich0K,"VvUAFi2E"
-🇲🇽 墨西哥 墨西哥城²  72.57.228.87 = socks5,72.57.228.87,62000,VUJYaWNoMEs6VnZVQUZpMkU=,""
-🇲🇾 马来西亚 吉隆坡  104.233.251.133 = VLESS,104.233.251.133,443,"4778eb4d-21e3-4c19-96e5-75c838ca5921",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=www.17173.com, public-key="v9ps4FHYtHJtJTYOdiNHhtUvllNkLVLKOnGidDvvlh4", short-id=8bf0455972fa9141
+🇲🇽 墨西哥 墨西哥城  72.57.228.30 = socks5,72.57.228.30,62000,VUJYaWNoMEs6VnZVQUZpMkU=,""
+🇲🇽 墨西哥 墨西哥城  72.57.228.87 = socks5,72.57.228.87,62000,VUJYaWNoMEs6VnZVQUZpMkU=,""
 🇲🇾 马来西亚 吉隆坡  47.250.37.244 = Shadowsocks,47.250.37.244,443,aes-256-cfb,"amazonskr05"
 🇲🇾 马来西亚 吉隆坡¹  47.250.84.25 = Trojan,47.250.84.25,443,"5931134d1cde66bf83a54acdfebe7ab2",transport=tcp
 🇲🇾 马来西亚 吉隆坡²  47.250.84.25 = Trojan,47.250.84.25,443,"5931134d1cde66bf83a54acdfebe7ab2",transport=tcp
 🇲🇾 马来西亚 吉隆坡³  47.250.84.25 = Trojan,47.250.84.25,443,"5931134d1cde66bf83a54acdfebe7ab2",transport=tcp
 🇲🇾 马来西亚 吉隆坡¹  47.250.88.209 = Shadowsocks,47.250.88.209,443,aes-256-cfb,"amazonskr05"
 🇲🇾 马来西亚 吉隆坡²  47.250.88.209 = Shadowsocks,47.250.88.209,443,aes-256-cfb,"amazonskr05"
-🇲🇾 马来西亚 吉隆坡³  47.250.88.209 = Shadowsocks,47.250.88.209,443,aes-256-cfb,"amazonskr05"
 🇲🇾 马来西亚 吉隆坡  47.254.200.156 = Shadowsocks,47.254.200.156,443,aes-256-cfb,"amazonskr05"
 🇳🇪 尼日尔 尼亚美¹  196.196.148.227 = VLESS,196.196.148.227,443,"2d0e52a0-2600-46a2-9b98-14ac868ce341",transport=tcp, over-tls=true, sni=6d0d3ct.se5.h1clayd.shop, public-key="N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k", short-id=5d790b096b251cd7
-🇳🇪 尼日尔 尼亚美²  196.196.148.227 = VLESS,196.196.148.227,443,"2d0e52a0-2600-46a2-9b98-14ac868ce341",transport=tcp, over-tls=true, sni=6d0d3ct.se5.h1clayd.shop
-🇳🇪 尼日尔 尼亚美³  196.196.148.227 = VLESS,196.196.148.227,443,"2d0e52a0-2600-46a2-9b98-14ac868ce341",transport=tcp, over-tls=true, sni=6d0d3ct.se5.h1clayd.shop, public-key="N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k", short-id=5d790b096b251cd7
+🇳🇪 尼日尔 尼亚美²  196.196.148.227 = VLESS,196.196.148.227,443,"2d0e52a0-2600-46a2-9b98-14ac868ce341",transport=tcp, over-tls=true, sni=6d0d3ct.se5.h1clayd.shop, public-key="N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k", short-id=5d790b096b251cd7
+🇳🇪 尼日尔 尼亚美³  196.196.148.227 = VLESS,196.196.148.227,443,"2d0e52a0-2600-46a2-9b98-14ac868ce341",transport=tcp, over-tls=true, sni=6d0d3ct.se5.h1clayd.shop
 🇳🇪 尼日尔 尼亚美⁴  196.196.148.227 = VLESS,196.196.148.227,443,"2d0e52a0-2600-46a2-9b98-14ac868ce341",transport=tcp, over-tls=true, sni=6d0d3ct.se5.h1clayd.shop, public-key="N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k", short-id=5d790b096b251cd7
-🇳🇪 尼日尔 尼亚美⁵  196.196.148.227 = VLESS,196.196.148.227,443,"2d0e52a0-2600-46a2-9b98-14ac868ce341",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=6d0d3ct.se5.h1clayd.shop, public-key="N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k", short-id=5d790b096b251cd7
-🇳🇪 尼日尔 尼亚美¹  196.196.148.85 = VLESS,196.196.148.85,443,"cda0862a-0f87-4be9-8ed8-1d0c9e382839",transport=tcp, over-tls=true, sni=5d0319t.nl7.h1clayd.click, public-key="l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs", short-id=361d0dd59c70516f
+🇳🇪 尼日尔 尼亚美⁵  196.196.148.227 = VLESS,196.196.148.227,443,"2d0e52a0-2600-46a2-9b98-14ac868ce341",transport=tcp, over-tls=true, sni=6d0d3ct.se5.h1clayd.shop, public-key="N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k", short-id=5d790b096b251cd7
+🇳🇪 尼日尔 尼亚美¹  196.196.148.85 = VLESS,196.196.148.85,443,"cda0862a-0f87-4be9-8ed8-1d0c9e382839",transport=tcp, over-tls=true, sni=5d0319t.nl7.h1clayd.click
 🇳🇪 尼日尔 尼亚美²  196.196.148.85 = VLESS,196.196.148.85,443,"cda0862a-0f87-4be9-8ed8-1d0c9e382839",transport=tcp, over-tls=true, sni=5d0319t.nl7.h1clayd.click, public-key="l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs", short-id=361d0dd59c70516f
 🇳🇪 尼日尔 尼亚美³  196.196.148.85 = VLESS,196.196.148.85,443,"cda0862a-0f87-4be9-8ed8-1d0c9e382839",transport=tcp, over-tls=true, sni=5d0319t.nl7.h1clayd.click, public-key="l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs", short-id=361d0dd59c70516f
 🇳🇪 尼日尔 尼亚美⁴  196.196.148.85 = VLESS,196.196.148.85,443,"cda0862a-0f87-4be9-8ed8-1d0c9e382839",transport=tcp, over-tls=true, sni=5d0319t.nl7.h1clayd.click, public-key="l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs", short-id=361d0dd59c70516f
 🇳🇪 尼日尔 尼亚美⁵  196.196.148.85 = VLESS,196.196.148.85,443,"cda0862a-0f87-4be9-8ed8-1d0c9e382839",transport=tcp, over-tls=true, sni=5d0319t.nl7.h1clayd.click, public-key="l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs", short-id=361d0dd59c70516f
-🇳🇬 尼日利亚 阿布贾¹  196.196.149.13 = VLESS,196.196.149.13,25661,"53a44f0c-a480-4042-802c-92e796ed77c9",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=drive-spain.peregrine-sub.net, public-key="6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4", short-id=515609a16c7e755d
-🇳🇬 尼日利亚 阿布贾²  196.196.149.13 = VLESS,196.196.149.13,25661,"53a44f0c-a480-4042-802c-92e796ed77c9",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=drive-spain.peregrine-sub.net, public-key="6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4", short-id=515609a16c7e755d
-🇳🇱 荷兰 Eygelshoven  185.23.19.149 = VLESS,185.23.19.149,443,"b412d71a-c1e7-4e2b-a5cd-cc6645754834",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=nl4.fernstatic.com, public-key="AyYzRutngfmY6GSMSXAU-8ZCTEoWoXFvs8BqvCugYEo", short-id=ec8b855ae5
-🇳🇱 荷兰 哈勒姆  51.158.206.34 = VLESS,51.158.206.34,23576,"48ff2b70-e180-582f-8866-d9a2edeed5f5",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=fuck.rkn, public-key="1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s", short-id=01
-🇳🇱 荷兰 阿姆斯特丹  82.38.31.162 = Shadowsocks,82.38.31.162,443,chacha20-ietf-poly1305,"oZIoA69Q8yhcQV8ka3Pa3A"
-🇳🇱 荷兰 阿姆斯特丹  82.38.31.165 = Shadowsocks,82.38.31.165,443,chacha20-ietf-poly1305,"oZIoA69Q8yhcQV8ka3Pa3A"
+🇳🇱 荷兰 Dronten  130.49.161.70 = Hysteria2,130.49.161.70,443,"p7Q76LzlnS4hIzr1W3staBOnUe_WwSkR", sni=hy2.aspidnet.xyz, skip-cert-verify=false, salamander-password=rG07s3COMIEvdnQipRyWzx_H_2xygNC3
+🇳🇱 荷兰 Eygelshoven  130.12.242.106 = VLESS,130.12.242.106,443,"bc058e69-0444-4c7b-98da-bd67f0b143da",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=deepl.com, public-key="vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8", short-id=15affa0af66dfc79
+🇳🇱 荷兰 阿姆斯特丹  156.67.120.205 = Shadowsocks,156.67.120.205,51628,chacha20-ietf-poly1305,"29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF"
+🇳🇱 荷兰 阿姆斯特丹  193.29.139.235 = Shadowsocks,193.29.139.235,443,chacha20-ietf-poly1305,"oZIoA69Q8yhcQV8ka3Pa3A"
 🇳🇱 荷兰 阿姆斯特丹  82.38.31.181 = Shadowsocks,82.38.31.181,8080,chacha20-ietf-poly1305,"k1dBOmOB4oqi7Ump37a1bQ"
-🇳🇱 荷兰 阿姆斯特丹  82.38.31.203 = Shadowsocks,82.38.31.203,8080,chacha20-ietf-poly1305,"k1dBOmOB4oqi7Ump37a1bQ"
+🇳🇱 荷兰 阿姆斯特丹  82.38.31.207 = Shadowsocks,82.38.31.207,8080,chacha20-ietf-poly1305,"k1dBOmOB4oqi7Ump37a1bQ"
 🇳🇱 荷兰 阿姆斯特丹  82.38.31.212 = Shadowsocks,82.38.31.212,8080,chacha20-ietf-poly1305,"k1dBOmOB4oqi7Ump37a1bQ"
-🇳🇱 荷兰 阿姆斯特丹  89.40.70.197 = Hysteria2,89.40.70.197,443,"a4b069f8-c87a-424a-a196-46743963f06c", sni=big2.cf-data-sync.ru, skip-cert-verify=false
-🇳🇱 荷兰 阿姆斯特丹  94.228.222.89 = VLESS,94.228.222.89,443,"792adb6f-cf3d-0001-92a7-018295ec24e6",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=key-master-saver.com, public-key="6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY", short-id=1c3e8241a8743df9
-🇳🇴 挪威 桑德尔福德  185.181.61.35 = VLESS,185.181.61.35,8443,"4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=no1.nfnpx.online, public-key="0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ", short-id=80658c8c412c90a1
-🇳🇴 挪威 桑德尔福德  194.5.98.83 = VLESS,194.5.98.83,8443,"2ff4039e-7c80-4cbf-97ac-2a1da573199a",transport=ws, path=/fp=chrome, host=proxytunnel-3uq.pages.dev, over-tls=true, sni=proxytunnel-3uq.pages.dev
+🇳🇱 荷兰 阿姆斯特丹  82.38.31.213 = Shadowsocks,82.38.31.213,8080,chacha20-ietf-poly1305,"k1dBOmOB4oqi7Ump37a1bQ"
+🇳🇱 荷兰 阿姆斯特丹  82.38.31.46 = Shadowsocks,82.38.31.46,8080,chacha20-ietf-poly1305,"oZIoA69Q8yhcQV8ka3Pa3A"
 🇳🇴 挪威 桑德尔福德  91.217.206.61 = VLESS,91.217.206.61,443,"4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=no2.starmy.store, public-key="dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM", short-id=e956f10dc81ca4e0
-🇳🇿 新西兰 奥克兰都会区  185.71.230.237 = VLESS,185.71.230.237,443,"2ff4039e-7c80-4cbf-97ac-2a1da573199a",transport=ws, path=/fp=chrome, host=proxytunnel-3uq.pages.dev, over-tls=true, sni=proxytunnel-3uq.pages.dev
-🇵🇱 波兰 华沙  144.31.4.91 = VLESS,144.31.4.91,443,"4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=pl2.nfnpx.online, public-key="LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4", short-id=c47eebaddf019503
 🇵🇱 波兰 华沙  194.35.226.195 = Hysteria2,194.35.226.195,443,"tg_7011805559_kochkodevocka_ix3", sni=network-pl.cpay.life, skip-cert-verify=true, salamander-password=JQEfcJzsnKjSTzXkHTCGpO7Uv7byudo0
 🇵🇱 波兰 华沙  201.58.178.236 = VLESS,201.58.178.236,443,"e894c08a-fecc-46f5-bf03-c95d0274c79d",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=lesson1.schoolpizorbz.xyz, public-key="AdOl7XVxVk4Yb_tBxjrG-FP5elV_V2MeI_6WVC4H41s", short-id=d14566fcec627162
 🇵🇱 波兰 华沙  217.30.10.44 = Shadowsocks,217.30.10.44,9095,aes-256-cfb,"N7j3pdTYkKmsy8CR"
-🇵🇱 波兰 华沙  70.34.243.176 = VLESS,70.34.243.176,443,"0bb8b560-b056-4245-8b9d-231a0a78c54b",transport=ws, path=/0bb8b560-b056-4245-8b9d-231a0a78c54b, host=vip.freevpn.cloudns.biz, over-tls=true, sni=vip.freevpn.cloudns.biz
-🇵🇱 波兰 日拉尔杜夫  45.142.212.191 = VLESS,45.142.212.191,443,"148917bd-0b37-42b8-98f4-aa94ca73e75a",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=travel.yandex.ru, public-key="tp7awfnKLbhIDkdYlT7Avf-SfUwt7ncX5oyWS5wQmR0", short-id=24c4
 🇵🇱 波兰 華沙  91.211.27.231 = Hysteria2,91.211.27.231,42848,"04920673-035c-410d-94e4-5b1469d3fb6f", skip-cert-verify=false
-🇷🇴 罗马尼亚 布加勒斯特  213.218.160.100 = VLESS,213.218.160.100,443,"0bb8b560-b056-4245-8b9d-231a0a78c54b",transport=ws, path=/0bb8b560-b056-4245-8b9d-231a0a78c54b, host=vip.freevpn.cloudns.biz, over-tls=true, sni=vip.freevpn.cloudns.biz
-🇷🇴 罗马尼亚 布加勒斯特¹  46.28.67.55 = VLESS,46.28.67.55,443,"d1a6a033-fdbd-46a6-a177-3370ba042b9f",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=www.cloudflare.com, public-key="i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU", short-id=d06d78e974491b6e
-🇷🇴 罗马尼亚 布加勒斯特²  46.28.67.55 = VLESS,46.28.67.55,443,"d1a6a033-fdbd-46a6-a177-3370ba042b9f",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=www.cloudflare.com
-🇸🇪 瑞典 斯德哥尔摩  138.199.55.243 = Shadowsocks,138.199.55.243,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-🇸🇪 瑞典 斯德哥尔摩  185.146.173.237 = VLESS,185.146.173.237,80,"8044d53d-2efb-4cc7-9587-4c95caa5ab56",transport=ws, path=/rxv2ray-rxv2ray-rxv2ray-rxv2ray?ed=2048, host=www.iran.ir.科斯涅過濾器.website., over-tls=false
-🇸🇪 瑞典 斯德哥尔摩  185.146.173.24 = VLESS,185.146.173.24,8880,"53ed61cd-8be2-46eb-b7c2-850a732ed849",transport=ws, path=/Tel:@Daily_ConfigsTel:@Daily_ConfigsTel:@Daily_ConfigsTel:@Daily_ConfigsTel:@Daily_Configs, host=Daily-ConfigsV2rayGmSix6.6.6.6.ir.Com.Site.xn--fhq0la447aac5504dea701axr1g.vigilantecollection.com., over-tls=false
-🇸🇪 瑞典 斯德哥尔摩  185.146.173.68 = VLESS,185.146.173.68,2095,"-DIGIV2RAY-",transport=ws, host=QUENTIN--_--DiG.radiot…</div>, over-tls=false
-🇸🇪 瑞典 斯德哥尔摩  77.221.138.243 = VLESS,77.221.138.243,443,"0bb8b560-b056-4245-8b9d-231a0a78c54b",transport=ws, path=/0bb8b560-b056-4245-8b9d-231a0a78c54b, host=vip.freevpn.cloudns.biz, over-tls=true, sni=vip.freevpn.cloudns.biz
+🇷🇴 罗马尼亚 布加勒斯特  46.28.67.55 = VLESS,46.28.67.55,443,"d1a6a033-fdbd-46a6-a177-3370ba042b9f",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=www.cloudflare.com
+🇷🇴 罗马尼亚 布加勒斯特¹  72.5.43.195 = Hysteria2,72.5.43.195,443,"9f1c560b-441f-40a4-a5fd-14b81b53838e", sni=buch-3.turbo-tunnel.com
+🇷🇴 罗马尼亚 布加勒斯特²  72.5.43.195 = Hysteria2,72.5.43.195,443,"9f1c560b-441f-40a4-a5fd-14b81b53838e", sni=buch-3.turbo-tunnel.com
+🇸🇪 瑞典 斯德哥尔摩¹  138.199.55.243 = Shadowsocks,138.199.55.243,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+🇸🇪 瑞典 斯德哥尔摩²  138.199.55.243 = Shadowsocks,138.199.55.243,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+🇸🇪 瑞典 斯德哥尔摩  185.146.173.185 = VLESS,185.146.173.185,2095,"db5a8d71-b3f3-4e5c-a2a9-e7f78c9d141c",transport=ws, path=/, host=V2ray-_-_-_-_-_-ShhProxy.TelegramChannelJoinBede.com., over-tls=false
+🇸🇪 瑞典 斯德哥尔摩  185.146.173.200 = VLESS,185.146.173.200,8880,"f8d2a4a1-5ccb-49dc-a1fb-36904313c2e4",transport=ws, path=/-LiV2ry@LIGHTNING6-TEL--@LIGHTNING6-TEL--@LIGHTNING6-TEL--@LIGHTNING6-JOIN-@LIGHTNING6-TEL--@LIGHTNING6-JOIN-@LIGHTNING6-TEL-@LIGHTNING6-TEL--@LIGHTNING6-JOIN-@LIGHTNING6-TEL--@LIGHTNING6?ed, host=www.speedtest.net.B.lightning-6.LiVE., over-tls=false
+🇸🇪 瑞典 斯德哥尔摩¹  185.146.173.58 = VLESS,185.146.173.58,8080,"fbc325f6-1d61-4c1e-8752-9e12b5463f82",transport=ws, path=/telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn?ed=2048, host=Kanal-polproxy.Vipnufilter.Online., over-tls=false
+🇸🇪 瑞典 斯德哥尔摩²  185.146.173.58 = VLESS,185.146.173.58,8080,"d9c4d8a1-f6a6-4cb8-b0b5-31d218ec3bce",transport=ws, path=/telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn?ed=2048, host=15.v2ray.mihanyas.ir.mbj.farsroid.com.xn--fhq0la447aac5504dea701axr1g.online., over-tls=false
+🇸🇪 瑞典 斯德哥尔摩  50.7.38.243 = Hysteria2,50.7.38.243,443,"d4ca9415f0eac7897472e1e5b86d2e96", sni=promo.betust.net, skip-cert-verify=false
 🇸🇪 瑞典 斯德哥尔摩¹  94.185.83.38 = VLESS,94.185.83.38,443,"e7fcb8cf-318b-0002-bf77-890dda2ca769",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=key-master-saver.com, public-key="6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY", short-id=1c3e8241a8743df9
-🇸🇪 瑞典 斯德哥尔摩²  94.185.83.38 = VLESS,94.185.83.38,443,"e7fcb8cf-318b-0002-bf77-890dda2ca769",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=key-master-saver.com, public-key="6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY", short-id=1c3e8241a8743df9
-🇸🇪 瑞典 斯德哥尔摩³  94.185.83.38 = VLESS,94.185.83.38,443,"c1e03378-a52a-0002-898a-1edd57c26ed5",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=brointelengence.com
-🇸🇪 瑞典 斯德哥尔摩⁴  94.185.83.38 = VLESS,94.185.83.38,443,"e7fcb8cf-318b-0002-bf77-890dda2ca769",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=key-master-saver.com, public-key="6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY", short-id=1c3e8241a8743df9
-🇸🇬 新加坡 新加坡  107.149.188.38 = VLESS,107.149.188.38,443,"4778eb4d-21e3-4c19-96e5-75c838ca5921",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=www.17173.com, public-key="8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g", short-id=d775f62d2182fd20
-🇸🇬 新加坡 新加坡  13.212.58.68 = Hysteria2,13.212.58.68,443,"qQe1z5kU8kN6SlKnDt9Ru3Qp", sni=vpn-sg-001.fastervpn.world
-🇸🇬 新加坡 新加坡  149.88.106.74 = Shadowsocks,149.88.106.74,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+🇸🇪 瑞典 斯德哥尔摩²  94.185.83.38 = VLESS,94.185.83.38,443,"73bd5b6b-bb81-0002-bc4e-726633ae8e6d",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=key-master-saver.com, public-key="6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY", short-id=1c3e8241a8743df9
+🇸🇪 瑞典 斯德哥尔摩³  94.185.83.38 = VLESS,94.185.83.38,443,"c1e03378-a52a-0002-898a-1edd57c26ed5",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=brointelengence.com, public-key="6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY", short-id=1c3e8241a8743df9
+🇸🇬 新加坡 新加坡  104.248.152.221 = VLESS,104.248.152.221,443,"9e6de9ae-8c01-403b-a4eb-0ce846d3734c",transport=ws, path=/9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048fp=chrome, host=6t.us.ci, over-tls=true, sni=6t.us.ci
+🇸🇬 新加坡 新加坡  119.161.102.60 = VLESS,119.161.102.60,12971,"d18884a7-5319-4e12-96d1-aba749b91b35",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=www.microsoft.com, public-key="ePOhpMPbSyTZ2nrQHnvA9UEvOhX7Rm50jJ92Ldhe0gw", short-id=f1d06fbb
+🇸🇬 新加坡 新加坡  139.162.33.165 = VLESS,139.162.33.165,443,"9e6de9ae-8c01-403b-a4eb-0ce846d3734c",transport=ws, path=/9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048fp=chrome, host=6t.us.ci, over-tls=true, sni=6t.us.ci
+🇸🇬 新加坡 新加坡¹  149.88.106.74 = Shadowsocks,149.88.106.74,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+🇸🇬 新加坡 新加坡²  149.88.106.74 = Shadowsocks,149.88.106.74,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 🇸🇬 新加坡 新加坡¹  149.88.107.47 = Shadowsocks,149.88.107.47,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 🇸🇬 新加坡 新加坡²  149.88.107.47 = Shadowsocks,149.88.107.47,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 🇸🇬 新加坡 新加坡  149.88.107.74 = Shadowsocks,149.88.107.74,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-🇸🇬 新加坡 新加坡¹  161.118.227.139 = VLESS,161.118.227.139,8443,"b69cf773-da16-486e-afce-a45b94f998b3",transport=ws, path=/flow=, host=senflarelink-node-m3bfbn.pages.dev, over-tls=true, sni=senflarelink-node-m3bfbn.pages.dev
-🇸🇬 新加坡 新加坡²  161.118.227.139 = VLESS,161.118.227.139,8443,"b69cf773-da16-486e-afce-a45b94f998b3",transport=ws, path=/flow=, host=senflarelink-node-m3bfbn.pages.dev, over-tls=true, sni=senflarelink-node-m3bfbn.pages.dev
-🇸🇬 新加坡 新加坡  18.143.172.78 = Hysteria2,18.143.172.78,443,"qQe1z5kU8kN6SlKnDt9Ru3Qp", sni=vpn-sg-001.fastervpn.world
-🇸🇬 新加坡 新加坡  5.34.177.164 = VLESS,5.34.177.164,443,"ca678d26-5435-4d13-b378-06c4c3b070ff",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=gateway.icloud.com
+🇸🇬 新加坡 新加坡  45.77.32.75 = VLESS,45.77.32.75,443,"5e90a83d-4082-42c1-abcf-bd5f06dee084",transport=ws, path=/5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048fp=chrome, host=8t.de5.net, over-tls=true, sni=8t.de5.net
+🇸🇬 新加坡 新加坡  66.80.2.252 = socks5,66.80.2.252,62000,dXNlcmViN2Q6YzBhMzRh,""
 🇹🇭 泰国 Ban Khok  151.246.109.86 = socks5,151.246.109.86,42000,QUozZDlnSnc6MXBCN0hWNnU=,""
-🇹🇭 泰国 Huai Khwang  103.14.164.202 = socks5,103.14.164.202,42000,route164JIa2CBPxfy,"VAwyJQX0iKMJiyCw5UVK9wGH"
+🇹🇭 泰国 Huai Khwang  103.14.164.30 = socks5,103.14.164.30,42000,cm91dGUxNjRKSWEyQ0JQeGZ5OlZBd3lKUVgwaUtNSml5Q3c1VVZLOXdHSA==,""
 🇹🇭 泰国 曼谷  104.234.70.136 = socks5,104.234.70.136,42000,cm50Mkw0WE86S1Q1aGlVOG8=,""
+🇹🇭 泰国 曼谷  104.234.70.82 = socks5,104.234.70.82,42000,cm50Mkw0WE86S1Q1aGlVOG8=,""
 🇹🇭 泰国 曼谷  109.66.136.234 = socks5,109.66.136.234,62000,cjNaelA4V1c6emRuaXZCYUk=,""
-🇹🇭 泰国 曼谷  168.222.8.119 = socks5,168.222.8.119,42000,SlBqYXJwVzM6YW8zVzVaTUw=,""
-🇹🇭 泰国 曼谷  168.222.8.4 = socks5,168.222.8.4,42000,SlBqYXJwVzM6YW8zVzVaTUw=,""
+🇹🇭 泰国 曼谷  109.66.136.242 = socks5,109.66.136.242,62000,cjNaelA4V1c6emRuaXZCYUk=,""
 🇹🇭 泰国 曼谷  168.222.8.66 = socks5,168.222.8.66,42000,SlBqYXJwVzM6YW8zVzVaTUw=,""
+🇹🇭 泰国 曼谷  192.204.15.138 = socks5,192.204.15.138,42000,WDNzM0p0ZUQ6bXBiSzAwUGw=,""
 🇹🇭 泰国 曼谷  45.201.39.74 = socks5,45.201.39.74,62000,eTJzdFRRbmY6d2oyc052RHU=,""
 🇹🇭 泰国 曼谷  87.84.49.140 = socks5,87.84.49.140,62000,a3M4Nzg0NDkyNjBkOllsUm9XdkUwZExfY1VxUzk0d1BlS25BNA==,""
-🇹🇭 泰国 曼谷  87.84.49.245 = socks5,87.84.49.245,62000,a3M4Nzg0NDkyNjBkOllsUm9XdkUwZExfY1VxUzk0d1BlS25BNA==,""
-🇹🇷 土耳其 伊斯坦布尔  194.87.41.228 = Shadowsocks,194.87.41.228,443,chacha20-ietf-poly1305,"JU2q16VbzePsdasZEbPXWT"
+🇹🇷 土耳其 伊斯坦布尔  64.49.15.180 = VLESS,64.49.15.180,2083,"b56a7590-d6fc-461f-8bbf-bbaa02e33747",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=tajomk.co.uk, public-key="5vA8j4TqM3oC_Y0ot3ZM5ZtvGAm2y6xWKtwgFi7fhXU", short-id=8f1672adae6b9a11
+🇹🇼 台湾 台北市  151.242.188.249 = VLESS,151.242.188.249,443,"9e6de9ae-8c01-403b-a4eb-0ce846d3734c",transport=ws, path=/9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048fp=chrome, host=6t.us.ci, over-tls=true, sni=6t.us.ci
 🇹🇼 台湾 台北市¹  85.237.207.141 = Trojan,85.237.207.141,443,"918cca0d-641f-4160-b3d2-1e48c15d1dd0",transport=ws, path=/images, host=44-ml-2.ccc4vortex.top, sni=44-ml-2.ccc4vortex.top
 🇹🇼 台湾 台北市²  85.237.207.141 = Trojan,85.237.207.141,443,"918cca0d-641f-4160-b3d2-1e48c15d1dd0",transport=ws, path=/images, host=44-ml-2.ccc4vortex.top, sni=44-ml-2.ccc4vortex.top, skip-cert-verify=true
 🇹🇼 台湾 台北市³  85.237.207.141 = Trojan,85.237.207.141,443,"918cca0d-641f-4160-b3d2-1e48c15d1dd0",transport=ws, path=/images, host=44-ml-2.ccc4vortex.top, sni=44-ml-2.ccc4vortex.top
-🇺🇸 美国 奥斯汀  141.193.213.20 = VMess,141.193.213.20,8443,auto,"bd67fcd2-ec34-40a6-aac6-67731f2d7011",transport=ws, alterId=0, path=/, host=matrix.phonicsindia.mobi, over-tls=true, sni=matrix.phonicsindia.mobi
-🇺🇸 美国 旧金山  8.6.112.86 = VLESS,8.6.112.86,8080,"990bf436-f1b9-4e7f-857d-14378acc4ae5",transport=ws, path=/, host=free.nadun.store, over-tls=false
-🇺🇸 美国 洛杉矶  148.135.86.162 = VLESS,148.135.86.162,10000,"327b1113-049e-4256-8d72-8815643dbb65",transport=tcp, flow=xtls-rprx-vision, over-tls=true, sni=addons.mozilla.org
-🇺🇸 美国 洛杉矶  23.150.152.38 = Shadowsocks,23.150.152.38,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-🇺🇸 美国 芝加哥  216.106.178.169 = Shadowsocks,216.106.178.169,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-🇺🇸 美国 芝加哥  84.32.54.215 = Hysteria2,84.32.54.215,443,"ed27e986-9002-4e0a-aa2a-4e278afa4ebc", sni=hy-us-102-154.w-mebel.pro, skip-cert-verify=false
-🇺🇸 美国 迈阿密  109.224.231.4 = VLESS,109.224.231.4,443,"3e0d1767-7d1b-49ca-80b1-134926d6aaac",transport=ws, path=/vless, over-tls=true, sni=wallweb-c24d-3e0d-2uwfg2.cranl.net
-🇺🇸 美国 迈阿密  193.151.160.18 = Shadowsocks,193.151.160.18,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+🇹🇼 台湾 大安区  45.221.112.39 = VLESS,45.221.112.39,443,"9e6de9ae-8c01-403b-a4eb-0ce846d3734c",transport=ws, path=/9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048fp=chrome, host=6t.us.ci, over-tls=true, sni=6t.us.ci
+🇺🇸 美国 Eagan  167.68.4.131 = VLESS,167.68.4.131,8443,"40af9131-d540-448a-bc56-5bba147a1dc3",transport=ws, path=/, host=proxy-34l.pages.dev, over-tls=true, sni=proxy-34l.pages.dev
+🇺🇸 美国 亚特兰大  149.40.57.133 = Shadowsocks,149.40.57.133,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+🇺🇸 美国 圣克拉拉  137.184.89.151 = Shadowsocks,137.184.89.151,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+🇺🇸 美国 圣克拉拉  169.197.142.68 = Shadowsocks,169.197.142.68,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+🇺🇸 美国 洛杉矶  172.235.50.209 = VLESS,172.235.50.209,443,"1d53bb9d-5c26-4706-b067-a09df0d22578",transport=ws, path=/ws, host=itunes.apple.com, over-tls=true, sni=itunes.apple.com, public-key="eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU", short-id=0c2ca327
+🇺🇸 美国 洛杉矶  198.55.109.181 = VLESS,198.55.109.181,443,"9e6de9ae-8c01-403b-a4eb-0ce846d3734c",transport=ws, path=/9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048fp=chrome, host=6t.us.ci, over-tls=true, sni=6t.us.ci
+🇺🇸 美国 洛杉矶  45.202.243.134 = VLESS,45.202.243.134,443,"5e90a83d-4082-42c1-abcf-bd5f06dee084",transport=ws, path=/5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048fp=chrome, host=8t.de5.net, over-tls=true, sni=8t.de5.net
+🇺🇸 美国 纽约市  199.232.0.177 = VLESS,199.232.0.177,443,"89b3cbba-e6ac-485a-9481-976a0415eab9",transport=ws, path=/veNbt06rF0tTFtp6/MTcyLjY0LjEzNC41OA==?ed=2560, host=Tahagoogooli.ir, over-tls=true, sni=SpEedteST.NET
+🇺🇸 美国 鳳凰城  95.215.201.18 = Shadowsocks,95.215.201.18,19999,aes-256-gcm,"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 🇿🇦 南非 约翰内斯堡¹  102.133.165.160 = Shadowsocks,102.133.165.160,16233,chacha20-ietf-poly1305,"Xsy8Ox4yOV3xLlpxtjzs3X"
 🇿🇦 南非 约翰内斯堡²  102.133.165.160 = Shadowsocks,102.133.165.160,16233,chacha20-ietf-poly1305,"Xsy8Ox4yOV3xLlpxtjzs3X"
 🇿🇦 南非 约翰内斯堡³  102.133.165.160 = Shadowsocks,102.133.165.160,16233,chacha20-ietf-poly1305,"Xsy8Ox4yOV3xLlpxtjzs3X"
