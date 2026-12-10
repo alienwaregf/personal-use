@@ -1,7 +1,7 @@
 # 数据来源：MetaCubeX
-# 上次更新时间：2026-12-10 00:16:05
-# 条数：blackmatrix7 0 条 + MetaCubeX 227 条 (geosite 227 / geoip 0) → 去重合并 227 条
-# Hash：c3ffba1f98cf10f7b6cb119f88d32bf2b332c1abaf814a8141cdfb85d9f89dc8
+# 上次更新时间：2026-12-11 07:57:41
+# 条数：blackmatrix7 0 条 + MetaCubeX 229 条 (geosite 229 / geoip 0) → 去重合并 229 条
+# Hash：7fad6d6299af64ef75425647092b57de1231d67f7f50ee01183715e0eef1e704
 payload:
   - DOMAIN,ai.google.dev
   - DOMAIN,alkalicore-pa.clients6.google.com
@@ -209,6 +209,8 @@ payload:
   - DOMAIN-SUFFIX,pplx.ai
   - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
   - DOMAIN-SUFFIX,qoder.com
+  - DOMAIN-SUFFIX,qwen.ai
+  - DOMAIN-SUFFIX,qwenlm.ai
   - DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
   - DOMAIN-SUFFIX,searchgpt.com
   - DOMAIN-SUFFIX,sider.ai

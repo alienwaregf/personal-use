@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-10 00:15:17
-# 条数：blackmatrix7 291159 条 + MetaCubeX 911 条 (geosite 911 / geoip 0) → 去重合并 291670 条，去冗 159 条，实存 291511 条
-# Hash：79436a92db3aeb46d66189e0a5f2eac6b1e379c4ce8c0392bc249f87e12c1813
+# 上次更新时间：2026-12-11 07:56:10
+# 条数：blackmatrix7 291159 条 + MetaCubeX 917 条 (geosite 917 / geoip 0) → 去重合并 291675 条，去冗 162 条，实存 291513 条
+# Hash：5685fe0dce65fae372b9787e152eaa644e548fcd3d1cfc0c899633bce2060885
 payload:
   - DOMAIN,0.code.cotsta.ru
   - DOMAIN,00-gov.cn
@@ -1079,7 +1079,6 @@ payload:
   - DOMAIN,ad-arata.com
   - DOMAIN,ad-beacon-v01.uliza.jp
   - DOMAIN,ad-cache.dopool.com
-  - DOMAIN,ad-cdn.qingting.fm
   - DOMAIN,ad-channel.diwodiwo.xyz
   - DOMAIN,ad-display.diwodiwo.xyz
   - DOMAIN,ad-exchange.toast.com
@@ -1194,8 +1193,6 @@ payload:
   - DOMAIN,adk2.net
   - DOMAIN,adlanding.admarketplace.net.akadns.net
   - DOMAIN,adlandpro.com
-  - DOMAIN,adlaunch.qingting.fm
-  - DOMAIN,adlaunch.qtfm.cn
   - DOMAIN,adlic.us-west-2.elasticbeanstalk.com
   - DOMAIN,adlipacbrakmjp.com
   - DOMAIN,adlock.in
@@ -27101,6 +27098,8 @@ payload:
   - DOMAIN-SUFFIX,ad-beta.flipboard.com
   - DOMAIN-SUFFIX,ad-bls-tracking.lemino.docomo.ne.jp
   - DOMAIN-SUFFIX,ad-brix.com
+  - DOMAIN-SUFFIX,ad-cdn.qingting.fm
+  - DOMAIN-SUFFIX,ad-cdn.qtfm.cn
   - DOMAIN-SUFFIX,ad-center.com
   - DOMAIN-SUFFIX,ad-channel.wikawika.xyz
   - DOMAIN-SUFFIX,ad-cheers.com
@@ -27572,6 +27571,7 @@ payload:
   - DOMAIN-SUFFIX,ad.qanda.ai
   - DOMAIN-SUFFIX,ad.qingting.fm
   - DOMAIN-SUFFIX,ad.qq.com
+  - DOMAIN-SUFFIX,ad.qtfm.cn
   - DOMAIN-SUFFIX,ad.qun.qq.com
   - DOMAIN-SUFFIX,ad.qyer.com
   - DOMAIN-SUFFIX,ad.rajasimo89.live
@@ -28894,6 +28894,8 @@ payload:
   - DOMAIN-SUFFIX,adlane.info
   - DOMAIN-SUFFIX,adlatch.com
   - DOMAIN-SUFFIX,adlaunch.moji.com
+  - DOMAIN-SUFFIX,adlaunch.qingting.fm
+  - DOMAIN-SUFFIX,adlaunch.qtfm.cn
   - DOMAIN-SUFFIX,adlayer.net
   - DOMAIN-SUFFIX,adlc-exchange.toast.com
   - DOMAIN-SUFFIX,adldjzbilxgpu.website

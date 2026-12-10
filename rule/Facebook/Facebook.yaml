@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-04 15:41:34
-# 条数：blackmatrix7 570 条 + MetaCubeX 521 条 (geosite 397 / geoip 124) → 去重合并 697 条，去冗 3 条，实存 694 条
-# Hash：a74bf8c644350d77236bceca36873ad99215e8766a09bc82641143900e127587
+# 上次更新时间：2026-12-11 07:57:23
+# 条数：blackmatrix7 570 条 + MetaCubeX 520 条 (geosite 397 / geoip 123) → 去重合并 696 条，去冗 3 条，实存 693 条
+# Hash：31e2dee7bc81d056efa012eab4a189a5fe0c08e4612cdf18ace6313ce8e7b7b2
 payload:
   - DOMAIN-KEYWORD,facebook
   - DOMAIN-KEYWORD,fbcdn
@@ -668,7 +668,6 @@ payload:
   - IP-CIDR6,2a03:2887:ff27::/48
   - IP-CIDR6,2a03:2887:ff28::/46
   - IP-CIDR6,2a03:2887:ff2e::/47
-  - IP-CIDR6,2a03:2887:ff30::/48
   - IP-CIDR6,2a03:2887:ff33::/48
   - IP-CIDR6,2a03:2887:ff37::/48
   - IP-CIDR6,2a03:2887:ff38::/46
