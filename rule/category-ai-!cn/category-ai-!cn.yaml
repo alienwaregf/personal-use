@@ -1,7 +1,7 @@
 # 数据来源：MetaCubeX
-# 上次更新时间：2026-12-25 13:26:21
-# 条数：blackmatrix7 0 条 + MetaCubeX 253 条 (geosite 253 / geoip 0) → 去重合并 253 条
-# Hash：93c0999abf3edb3024b103922eb270e73ee0ce8b3c7d8a905fe194310df64931
+# 上次更新时间：2026-12-29 18:42:20
+# 条数：blackmatrix7 0 条 + MetaCubeX 255 条 (geosite 255 / geoip 0) → 去重合并 255 条
+# Hash：8a4ca42fc1e86b38ab1fcbb0b943ab35613056ebde598b5c10cdede022f9ec99
 payload:
   - DOMAIN,aicode.clients.google.com
   - DOMAIN,aicode.clients6.google.com
@@ -55,6 +55,7 @@ payload:
   - DOMAIN,production-openaicom-storage.azureedge.net
   - DOMAIN,robinfrontend-pa.googleapis.com
   - DOMAIN,servd-anthropic-website.b-cdn.net
+  - DOMAIN,stitch.googleapis.com
   - DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
   - DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
   - DOMAIN-SUFFIX,agentclientprotocol.com
@@ -234,6 +235,7 @@ payload:
   - DOMAIN-SUFFIX,sider.ai
   - DOMAIN-SUFFIX,sora.com
   - DOMAIN-SUFFIX,spicywriter.com
+  - DOMAIN-SUFFIX,stitch.google.com
   - DOMAIN-SUFFIX,stitch.withgoogle.com
   - DOMAIN-SUFFIX,suno.ai
   - DOMAIN-SUFFIX,suno.com

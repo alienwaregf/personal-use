@@ -1,8 +1,9 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-25 07:26:29
-# 条数：blackmatrix7 33 条 + MetaCubeX 44 条 (geosite 24 / geoip 20) → 去重合并 51 条
-# Hash：bd6b7da077bb3df468c23681d7e4cd67fe3a50fc2227bae0b247111b84c1dbb7
+# 上次更新时间：2026-12-29 18:42:17
+# 条数：blackmatrix7 33 条 + MetaCubeX 45 条 (geosite 25 / geoip 20) → 去重合并 52 条
+# Hash：d43aa2453e55abfc656d277ef1d6a34e82612117b70471f2dc2ac113aad958a5
 payload:
+  - DOMAIN,o30969.ingest.us.sentry.io
   - DOMAIN-KEYWORD,twitter
   - DOMAIN-SUFFIX,ads-twitter.com
   - DOMAIN-SUFFIX,cms-twdigitalassets.com

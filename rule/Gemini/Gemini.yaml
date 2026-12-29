@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-25 13:25:59
-# 条数：blackmatrix7 13 条 + MetaCubeX 61 条 (geosite 61 / geoip 0) → 去重合并 68 条，去冗 3 条，实存 65 条
-# Hash：8811caf55cf91c5a9b09efc6bebe7c6340327c055a22bf62b1bb4d4b09fc81e0
+# 上次更新时间：2026-12-29 18:41:58
+# 条数：blackmatrix7 13 条 + MetaCubeX 63 条 (geosite 63 / geoip 0) → 去重合并 70 条，去冗 3 条，实存 67 条
+# Hash：c0b8dcc27c498e3812bb54b9493597fc40fabab646b6064b01bd317ed245fc47
 payload:
   - DOMAIN,aicode.clients.google.com
   - DOMAIN,aicode.clients6.google.com
@@ -31,6 +31,7 @@ payload:
   - DOMAIN,notebooklm-pa.googleapis.com
   - DOMAIN,notebooklm.googleapis.com
   - DOMAIN,robinfrontend-pa.googleapis.com
+  - DOMAIN,stitch.googleapis.com
   - DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
   - DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
   - DOMAIN-KEYWORD,colab
@@ -67,4 +68,5 @@ payload:
   - DOMAIN-SUFFIX,opal.google
   - DOMAIN-SUFFIX,opal.google.com
   - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
+  - DOMAIN-SUFFIX,stitch.google.com
   - DOMAIN-SUFFIX,stitch.withgoogle.com
