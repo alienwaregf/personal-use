@@ -1,7 +1,7 @@
 # 数据来源：MetaCubeX
-# 上次更新时间：2026-12-29 18:42:20
-# 条数：blackmatrix7 0 条 + MetaCubeX 255 条 (geosite 255 / geoip 0) → 去重合并 255 条
-# Hash：8a4ca42fc1e86b38ab1fcbb0b943ab35613056ebde598b5c10cdede022f9ec99
+# 上次更新时间：2026-12-30 23:58:00
+# 条数：blackmatrix7 0 条 + MetaCubeX 256 条 (geosite 256 / geoip 0) → 去重合并 256 条
+# Hash：be2f5db5432fbbbac3d1cb7f10d0bda08a21decee674753f71286a1b2ba020ac
 payload:
   - DOMAIN,aicode.clients.google.com
   - DOMAIN,aicode.clients6.google.com
@@ -153,6 +153,7 @@ payload:
   - DOMAIN-SUFFIX,gemma.ai
   - DOMAIN-SUFFIX,generativeai.google
   - DOMAIN-SUFFIX,githubcopilot.com
+  - DOMAIN-SUFFIX,google.ai
   - DOMAIN-SUFFIX,grazie.ai
   - DOMAIN-SUFFIX,grazie.aws.intellij.net
   - DOMAIN-SUFFIX,grok.com

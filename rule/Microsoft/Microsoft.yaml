@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-25 07:26:22
-# 条数：blackmatrix7 670 条 + MetaCubeX 713 条 (geosite 713 / geoip 0) → 去重合并 849 条，去冗 82 条，实存 767 条
-# Hash：a4a2a61dfec3544781a872bd577721cfcc4b35bb779f86a37338e9f0b47216ac
+# 上次更新时间：2026-12-30 23:57:49
+# 条数：blackmatrix7 670 条 + MetaCubeX 714 条 (geosite 714 / geoip 0) → 去重合并 849 条，去冗 80 条，实存 769 条
+# Hash：939073f44cdcce545dae781dbc8bc743568ff656fc9b919cb80d63e9716218e2
 payload:
   - DOMAIN,aurora-customization-usw2.lithium.com
   - DOMAIN,github-api.arkoselabs.com
@@ -114,6 +114,7 @@ payload:
   - DOMAIN-SUFFIX,azurecosmosdb.net
   - DOMAIN-SUFFIX,azurecr-test.cn
   - DOMAIN-SUFFIX,azurecr.cn
+  - DOMAIN-SUFFIX,azurecr.io
   - DOMAIN-SUFFIX,azuredatabricks.net
   - DOMAIN-SUFFIX,azuredevopslaunch.com
   - DOMAIN-SUFFIX,azuredigitaltwin.com
@@ -305,6 +306,7 @@ payload:
   - DOMAIN-SUFFIX,img-s-msn-com.akamaized.net
   - DOMAIN-SUFFIX,ingads.com
   - DOMAIN-SUFFIX,insiderdevtour.com
+  - DOMAIN-SUFFIX,int-azure-api.net
   - DOMAIN-SUFFIX,internetexplorer.co
   - DOMAIN-SUFFIX,internetexplorer.com
   - DOMAIN-SUFFIX,intunewiki.com

@@ -1,8 +1,9 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-25 07:26:19
-# 条数：blackmatrix7 48 条 + MetaCubeX 65 条 (geosite 65 / geoip 0) → 去重合并 91 条，去冗 1 条，实存 90 条
-# Hash：5a8cb88fb479025f3abced6adea27a1207d4ae3c2384185b473595df59db262a
+# 上次更新时间：2026-12-30 23:57:46
+# 条数：blackmatrix7 48 条 + MetaCubeX 66 条 (geosite 66 / geoip 0) → 去重合并 92 条，去冗 1 条，实存 91 条
+# Hash：9be8c98a3917078f98e80e3d255e52fd7958a5ed72f88736b4dca7969d6ba98b
 payload:
+  - DOMAIN,d1mgq2hv32qvw2.cloudfront.net
   - DOMAIN-SUFFIX,bcbolthboa-a.akamaihd.net
   - DOMAIN-SUFFIX,beforeigners.com
   - DOMAIN-SUFFIX,brightline.tv
