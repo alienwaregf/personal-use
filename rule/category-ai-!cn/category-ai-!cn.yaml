@@ -1,7 +1,7 @@
 # 数据来源：MetaCubeX
-# 上次更新时间：2026-12-30 23:58:00
-# 条数：blackmatrix7 0 条 + MetaCubeX 256 条 (geosite 256 / geoip 0) → 去重合并 256 条
-# Hash：be2f5db5432fbbbac3d1cb7f10d0bda08a21decee674753f71286a1b2ba020ac
+# 上次更新时间：2027-01-01 02:34:40
+# 条数：blackmatrix7 0 条 + MetaCubeX 257 条 (geosite 257 / geoip 0) → 去重合并 257 条
+# Hash：8fb96c4fb93ebf1d48ed05e1c2e04fa5229847ace0debfcafe45d91a76387916
 payload:
   - DOMAIN,aicode.clients.google.com
   - DOMAIN,aicode.clients6.google.com
@@ -255,6 +255,7 @@ payload:
   - DOMAIN-SUFFIX,vibes.ai
   - DOMAIN-SUFFIX,windsurf.build
   - DOMAIN-SUFFIX,windsurf.com
+  - DOMAIN-SUFFIX,workbuddy.ai
   - DOMAIN-SUFFIX,x.ai
   - DOMAIN-SUFFIX,youmind.ai
   - DOMAIN-SUFFIX,youmind.com

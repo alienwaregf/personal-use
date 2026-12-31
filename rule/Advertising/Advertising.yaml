@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-30 23:56:36
-# 条数：blackmatrix7 291159 条 + MetaCubeX 904 条 (geosite 904 / geoip 0) → 去重合并 291673 条，去冗 162 条，实存 291511 条
-# Hash：7ec02eee1c2a47a8aed51938dee1a064be1940ef39361c65f5f430aefb65f9f2
+# 上次更新时间：2027-01-01 02:33:31
+# 条数：blackmatrix7 291159 条 + MetaCubeX 905 条 (geosite 905 / geoip 0) → 去重合并 291674 条，去冗 162 条，实存 291512 条
+# Hash：8c43656133d04ca3dff9a618daadafdb09a3e93731eca39b94df12954e79aefc
 payload:
   - DOMAIN,0.code.cotsta.ru
   - DOMAIN,00-gov.cn
@@ -30694,6 +30694,7 @@ payload:
   - DOMAIN-SUFFIX,adsbtrk.com
   - DOMAIN-SUFFIX,adsbuddy.net
   - DOMAIN-SUFFIX,adsbuyclick.com
+  - DOMAIN-SUFFIX,adsbygoogle.com
   - DOMAIN-SUFFIX,adsc.wasu.tv
   - DOMAIN-SUFFIX,adscads.de
   - DOMAIN-SUFFIX,adscale.de
